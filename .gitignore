@@ -1,0 +1,52 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Cache
+cache/
+*.cache
+
+# Production outputs
+outputs/
+production/*/clips/
+production/*/references/
+production/*/audio/
+
+# Temporary
+tmp/
+*.tmp
+
+# IDE specific
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.suo
