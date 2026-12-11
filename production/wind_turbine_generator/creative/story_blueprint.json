@@ -1,0 +1,66 @@
+{
+  "topic": "wind turbine generator",
+  "slug": "wind_turbine_generator",
+  "core_question": "How does a wind turbine generator actually work at the physical level?",
+  "curiosity_hook": "Every second, wind turbine generator handles enough electricity for 1,500 homes \u2014 but almost no one knows how.",
+  "hook_visual": "Extreme close-up of the wind turbine generator's critical interface, then pull back to reveal scale",
+  "why_care": "The electricity powering your home likely passed through a generator spinning at 1500 RPM, driven by nothing but moving air.",
+  "central_mechanism": "The high-speed shaft connects to the generator at 1500-1800 rpm",
+  "beats": [
+    {
+      "name": "Hook",
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "purpose": "Contrast visible simplicity with hidden complexity",
+      "key_revelation": "The blades are just the visible tip of a precision drivetrain",
+      "narration": "These blades look like they just spin. But inside that nacelle? A gearbox turning 15 RPM into 1500, and a generator where magnets dance past copper at precisely the right speed.",
+      "visual_reveal": "Blades spinning \u2192 cut into nacelle interior"
+    },
+    {
+      "name": "Discovery",
+      "time_start": 4.0,
+      "time_end": 9.0,
+      "purpose": "Show the drivetrain architecture",
+      "key_revelation": "Three stages: rotor \u2192 gearbox \u2192 generator",
+      "narration": "Three stages. The rotor captures wind at 15 RPM. The gearbox multiplies it 100x. The generator converts rotation to electricity via Faraday's law \u2014 spinning magnets, stationary copper, induced current.",
+      "visual_reveal": "Exploded view: rotor \u2192 gearbox \u2192 generator"
+    },
+    {
+      "name": "Mechanism",
+      "time_start": 9.0,
+      "time_end": 17.0,
+      "purpose": "Explain electromagnetic induction in the generator",
+      "key_revelation": "Changing magnetic flux induces AC current in stator windings",
+      "narration": "As the rotor spins, its magnetic field sweeps past copper coils. That changing flux pushes electrons back and forth \u2014 50 or 60 times per second. That's AC power, born from motion and magnetism.",
+      "visual_reveal": "Rotor magnets passing stator coils \u2192 sine wave visualization"
+    },
+    {
+      "name": "Deep Dive",
+      "time_start": 17.0,
+      "time_end": 25.0,
+      "purpose": "Reveal the power electronics that make grid connection possible",
+      "key_revelation": "Wild AC \u2192 DC \u2192 Clean grid-synchronized AC",
+      "narration": "But turbine speed varies with wind. So the wild AC gets rectified to DC, then inverted back to perfect 60Hz AC \u2014 phase-locked to the grid. That's the secret: power electronics tame the wind into utility-grade electricity.",
+      "visual_reveal": "Rectifier \u2192 DC link \u2192 Inverter \u2192 Grid synchronization"
+    },
+    {
+      "name": "Payoff",
+      "time_start": 25.0,
+      "time_end": 30.0,
+      "purpose": "Connect to viewer's experience",
+      "key_revelation": "Your lights are powered by engineered wind capture",
+      "narration": "Next time you flip a switch \u2014 some of those electrons were pushed by wind across a magnetic field, tamed by power electronics, and delivered through the grid. That's not luck. That's engineering. Subscribe for more.",
+      "visual_reveal": "Turbine in landscape \u2192 transmission lines \u2192 home light switch"
+    }
+  ],
+  "visual_reveal_strategy": "The rotor magnets passing stator coils, visualized as magnetic field lines inducing current \u2014 the moment motion becomes electricity",
+  "constraints": [
+    "One central mechanism only",
+    "No fictional stories",
+    "Technical accuracy over drama",
+    "Visuals must match narration beat-for-beat",
+    "30 seconds \u00b1 2 seconds total",
+    "Vertical 9:16 composition throughout"
+  ],
+  "generated_at": "2026-12-11T16:31:16.081198"
+}

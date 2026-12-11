@@ -1,0 +1,290 @@
+{
+  "topic": "wind turbine generator",
+  "slug": "wind_turbine_generator",
+  "total_duration": 30.0,
+  "scene_count": 5,
+  "scenes": [
+    {
+      "scene_id": "S01",
+      "order": 1,
+      "narrative_purpose": "Hook: Contrast visible simplicity with hidden complexity",
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "duration": 4.0,
+      "narration": "These blades look like they just spin. But inside that nacelle? A gearbox turning 15 RPM into 1500, and a generator where magnets dance past copper at precisely the right speed.",
+      "opening_visual": "Low angle: Three 60m blades rotating at 15 RPM. Golden hour light. Camera pushes in toward nacelle.",
+      "main_action": "Continuous dolly from blades \u2192 nacelle skin \u2192 cut into interior.",
+      "closing_visual": "Nacelle cutaway revealed: rotor \u2192 main shaft \u2192 gearbox \u2192 generator.",
+      "camera": {
+        "position": "Low angle, 35mm, 50m from turbine",
+        "movement": "Dolly forward 40m over 4s, slight crane up",
+        "speed": "Steady 10m/s virtual",
+        "lens": "35mm \u2192 24mm",
+        "focus": "Blade tips \u2192 nacelle center",
+        "framing": "Vertical 9:16, blades upper 2/3 \u2192 nacelle centered"
+      },
+      "reference_images": [
+        "REF-001"
+      ],
+      "flow_generation_method": "Image-to-Video (REF-001)",
+      "transition_to_next": "Match cut: nacelle exterior \u2192 nacelle cutaway interior",
+      "sound_cues": [
+        {
+          "cue_id": "SFX-001",
+          "description": "Wind through blades + distant turbine hum",
+          "trigger": "on_visual",
+          "timestamp": 0.0,
+          "duration": 4.0,
+          "relative_loudness_db": -15,
+          "file_suggestion": "assets/sfx/wind_turbine.wav",
+          "background_music": false
+        },
+        {
+          "cue_id": "BGM-001",
+          "description": "Subtle ambient drone",
+          "trigger": "at_timestamp",
+          "timestamp": 0.0,
+          "duration": 30.0,
+          "relative_loudness_db": -28,
+          "file_suggestion": "assets/music/lofi_ambient_30s.wav",
+          "background_music": true
+        }
+      ],
+      "continuity_requirements": [
+        "Blade color #E0E0E0, tower #4A4A4A",
+        "Rotation 15 RPM (1 rev per 4s)",
+        "Golden hour lighting consistent"
+      ]
+    },
+    {
+      "scene_id": "S02",
+      "order": 2,
+      "narrative_purpose": "Discovery: Drivetrain architecture revealed",
+      "time_start": 4.0,
+      "time_end": 9.0,
+      "duration": 5.0,
+      "narration": "Three stages. The rotor captures wind at 15 RPM. The gearbox multiplies it 100x. The generator converts rotation to electricity via Faraday's law \u2014 spinning magnets, stationary copper, induced current.",
+      "opening_visual": "Exploded isometric: Rotor \u2192 main shaft \u2192 3-stage planetary gearbox \u2192 generator rotor/stator.",
+      "main_action": "Components assemble: rotor locks to shaft \u2192 shaft engages gearbox sun gear \u2192 planet carrier spins \u2192 generator rotor locks.",
+      "closing_visual": "Assembled drivetrain, arrows showing 15 RPM \u2192 1500 RPM \u2192 electrical frequency.",
+      "camera": {
+        "position": "Isometric, 30\u00b0 elevation, 45\u00b0 azimuth",
+        "movement": "Slow orbit 15\u00b0 over 5s, components animate in",
+        "speed": "Orbit 3\u00b0/s",
+        "lens": "50mm equiv, orthographic preferred",
+        "focus": "Deep, all components sharp",
+        "framing": "Vertical 9:16, drivetrain centered, rotation arrows overlay"
+      },
+      "reference_images": [
+        "REF-002"
+      ],
+      "flow_generation_method": "Image-to-Video (REF-002) + Text-to-Video (assembly animation)",
+      "transition_to_next": "Zoom into generator air gap (REF-002 \u2192 REF-003)",
+      "sound_cues": [
+        {
+          "cue_id": "SFX-002",
+          "description": "Gear meshing whine (rising pitch)",
+          "trigger": "on_visual",
+          "timestamp": 4.5,
+          "duration": 3.0,
+          "relative_loudness_db": -14,
+          "file_suggestion": "assets/sfx/gear_mesh.wav",
+          "background_music": false
+        },
+        {
+          "cue_id": "SFX-003",
+          "description": "Generator electrical hum begins",
+          "trigger": "on_visual",
+          "timestamp": 8.0,
+          "duration": 2.0,
+          "relative_loudness_db": -12,
+          "file_suggestion": "assets/sfx/gen_hum.wav",
+          "background_music": false
+        }
+      ],
+      "continuity_requirements": [
+        "Gear ratio visually 1:100 (small \u2192 large)",
+        "Rotor/stator proportions consistent",
+        "Shaft alignment perfect"
+      ]
+    },
+    {
+      "scene_id": "S03",
+      "order": 3,
+      "narrative_purpose": "Mechanism: Electromagnetic induction in action",
+      "time_start": 9.0,
+      "time_end": 17.0,
+      "duration": 8.0,
+      "narration": "As the rotor spins, its magnetic field sweeps past copper coils. That changing flux pushes electrons back and forth \u2014 50 or 60 times per second. That's AC power, born from motion and magnetism.",
+      "opening_visual": "Extreme close-up: Rotor magnets (NdFeB, #1A1A1A) passing stator teeth. Magnetic field lines visualized (animated).",
+      "main_action": "1) Rotor magnet approaches stator tooth \u2192 flux builds. 2) Flux peaks \u2192 current peak. 3) Magnet passes \u2192 flux collapses \u2192 current reverses. 4) Sine wave visualization synchronized.",
+      "closing_visual": "Three-phase visualization: 3 sine waves 120\u00b0 apart. Frequency counter: 60 Hz.",
+      "camera": {
+        "position": "Macro, perpendicular to air gap, 5cm",
+        "movement": "1) Locked (0-3s). 2) Rack focus magnet\u2192coil (3-4s). 3) Slow orbit 10\u00b0 (4-8s).",
+        "speed": "Orbit 2.5\u00b0/s",
+        "lens": "Macro 100mm",
+        "focus": "Rack: magnet surface \u2192 coil winding \u2192 field lines",
+        "framing": "Vertical 9:16, air gap centered, sine wave overlay bottom"
+      },
+      "reference_images": [
+        "REF-003"
+      ],
+      "flow_generation_method": "Image-to-Video (REF-003) + Text-to-Video (field lines + sine wave)",
+      "transition_to_next": "Pull back from generator \u2192 power converter cabinet (REF-004)",
+      "sound_cues": [
+        {
+          "cue_id": "SFX-004",
+          "description": "60Hz electrical hum (pure tone)",
+          "trigger": "on_visual",
+          "timestamp": 9.0,
+          "duration": 8.0,
+          "relative_loudness_db": -10,
+          "file_suggestion": "assets/sfx/60hz_hum.wav",
+          "background_music": false
+        },
+        {
+          "cue_id": "SFX-005",
+          "description": "Phase shift click (3-phase)",
+          "trigger": "on_visual",
+          "timestamp": 12.0,
+          "duration": 0.3,
+          "relative_loudness_db": -15,
+          "file_suggestion": "assets/sfx/phase_click.wav",
+          "background_music": false
+        }
+      ],
+      "continuity_requirements": [
+        "Magnet #1A1A1A, copper #B87333, steel #707070",
+        "60Hz = 16.67ms period, 3 phases 5.56ms apart",
+        "Field line style consistent"
+      ]
+    },
+    {
+      "scene_id": "S04",
+      "order": 4,
+      "narrative_purpose": "Deep Dive: Power electronics tame the wild wind",
+      "time_start": 17.0,
+      "time_end": 25.0,
+      "duration": 8.0,
+      "narration": "But turbine speed varies with wind. So the wild AC gets rectified to DC, then inverted back to perfect 60Hz AC \u2014 phase-locked to the grid. That's the secret: power electronics tame the wind into utility-grade electricity.",
+      "opening_visual": "Power converter cabinet cutaway: Rectifier \u2192 DC link (capacitors) \u2192 Inverter (IGBTs) \u2192 Filter \u2192 Grid.",
+      "main_action": "Signal flow animation: Wild AC (variable freq) \u2192 Rectifier \u2192 Smooth DC \u2192 Inverter (PWM) \u2192 Clean 60Hz sine \u2192 Grid sync.",
+      "closing_visual": "Grid synchronization scope: Inverter output locks to grid phase. Green checkmark.",
+      "camera": {
+        "position": "Cutaway cabinet, isometric 30\u00b0",
+        "movement": "Slow orbit 20\u00b0, signal flow arrows animate",
+        "speed": "Orbit 2.5\u00b0/s",
+        "lens": "35mm equiv, slight perspective",
+        "focus": "Component sequence: rectifier \u2192 DC link \u2192 inverter",
+        "framing": "Vertical 9:16, cabinet fills frame, signal overlay"
+      },
+      "reference_images": [
+        "REF-004"
+      ],
+      "flow_generation_method": "Image-to-Video (REF-004) + Text-to-Video (signal flow)",
+      "transition_to_next": "Pull back from cabinet \u2192 transmission lines \u2192 landscape (REF-001, REF-005)",
+      "sound_cues": [
+        {
+          "cue_id": "SFX-006",
+          "description": "Rectifier diode switching (subtle)",
+          "trigger": "on_visual",
+          "timestamp": 17.5,
+          "duration": 1.0,
+          "relative_loudness_db": -18,
+          "file_suggestion": "assets/sfx/rectifier.wav",
+          "background_music": false
+        },
+        {
+          "cue_id": "SFX-007",
+          "description": "Inverter PWM whistle (high freq)",
+          "trigger": "on_visual",
+          "timestamp": 20.0,
+          "duration": 2.0,
+          "relative_loudness_db": -20,
+          "file_suggestion": "assets/sfx/pwm_whistle.wav",
+          "background_music": false
+        },
+        {
+          "cue_id": "SFX-008",
+          "description": "Grid sync 'lock' tone",
+          "trigger": "on_visual",
+          "timestamp": 24.0,
+          "duration": 0.5,
+          "relative_loudness_db": -8,
+          "file_suggestion": "assets/sfx/grid_lock.wav",
+          "background_music": false
+        }
+      ],
+      "continuity_requirements": [
+        "IGBT modules visible in inverter",
+        "DC link capacitors #3A3A3A",
+        "Grid sync visualization consistent style"
+      ]
+    },
+    {
+      "scene_id": "S05",
+      "order": 5,
+      "narrative_purpose": "Payoff: Connect to viewer's light switch",
+      "time_start": 25.0,
+      "time_end": 30.0,
+      "duration": 5.0,
+      "narration": "Next time you flip a switch \u2014 some of those electrons were pushed by wind across a magnetic field, tamed by power electronics, and delivered through the grid. That's not luck. That's engineering. Subscribe for more.",
+      "opening_visual": "Transmission lines from wind farm \u2192 substation \u2192 distribution \u2192 neighborhood transformer \u2192 home service drop.",
+      "main_action": "Camera follows lines \u2192 transformer \u2192 service panel \u2192 light switch. Finger flips switch. Bulb illuminates.",
+      "closing_visual": "Bulb glow \u2192 pull back to wind farm at sunset. Text: 'Engineered. Not luck.'",
+      "camera": {
+        "position": "Tracking along lines \u2192 macro switch \u2192 pull back to landscape",
+        "movement": "1) Tracking along lines (0-2s). 2) Macro on switch (2-3s). 3) Crane pull-back to wide (3-5s).",
+        "speed": "Tracking 1s, macro 0.5s, crane 2s",
+        "lens": "35mm \u2192 100mm \u2192 16mm",
+        "focus": "Lines \u2192 switch mechanism \u2192 turbine array",
+        "framing": "Vertical 9:16, lines vertical \u2192 switch centered \u2192 turbines centered"
+      },
+      "reference_images": [
+        "REF-001",
+        "REF-005"
+      ],
+      "flow_generation_method": "Image-to-Video (REF-001, REF-005) + Text-to-Video (switch/bulb)",
+      "transition_to_next": "End \u2014 fade to black with channel logo",
+      "sound_cues": [
+        {
+          "cue_id": "SFX-009",
+          "description": "Switch click + bulb warm-up",
+          "trigger": "on_visual",
+          "timestamp": 25.5,
+          "duration": 0.5,
+          "relative_loudness_db": -6,
+          "file_suggestion": "assets/sfx/switch_bulb.wav",
+          "background_music": false
+        },
+        {
+          "cue_id": "SFX-010",
+          "description": "Success resolve chord",
+          "trigger": "on_visual",
+          "timestamp": 27.0,
+          "duration": 0.5,
+          "relative_loudness_db": -8,
+          "file_suggestion": "assets/sfx/success_chime.wav",
+          "background_music": false
+        },
+        {
+          "cue_id": "BGM-001",
+          "description": "Music resolve",
+          "trigger": "at_timestamp",
+          "timestamp": 25.0,
+          "duration": 5.0,
+          "relative_loudness_db": -20,
+          "file_suggestion": "assets/music/lofi_ambient_30s.wav",
+          "background_music": true
+        }
+      ],
+      "continuity_requirements": [
+        "Turbine array matches REF-001",
+        "Sunset lighting consistent",
+        "Final frame holds for end screen"
+      ]
+    }
+  ],
+  "generated_at": "2026-12-11T16:31:16.086265"
+}

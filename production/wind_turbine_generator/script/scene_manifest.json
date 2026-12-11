@@ -1,0 +1,67 @@
+{
+  "topic": "wind_turbine_generator",
+  "total_duration": 30.0,
+  "scenes": [
+    {
+      "scene_id": "S01",
+      "duration": 4.0,
+      "narration_start": 0.0,
+      "narration_end": 4.0,
+      "narration_text": "These blades look like they just spin. But inside that nacelle? A gearbox turning 15 RPM into 1500, and a generator where magnets dance past copper at precisely the right speed.",
+      "reference_image_ids": [
+        "REF-001"
+      ],
+      "flow_generation_method": "Image-to-Video (REF-001)",
+      "transition_to_next": "Match cut: nacelle exterior \u2192 nacelle cutaway interior"
+    },
+    {
+      "scene_id": "S02",
+      "duration": 5.0,
+      "narration_start": 4.0,
+      "narration_end": 9.0,
+      "narration_text": "Three stages. The rotor captures wind at 15 RPM. The gearbox multiplies it 100x. The generator converts rotation to electricity via Faraday's law \u2014 spinning magnets, stationary copper, induced current.",
+      "reference_image_ids": [
+        "REF-002"
+      ],
+      "flow_generation_method": "Image-to-Video (REF-002) + Text-to-Video (assembly animation)",
+      "transition_to_next": "Zoom into generator air gap (REF-002 \u2192 REF-003)"
+    },
+    {
+      "scene_id": "S03",
+      "duration": 8.0,
+      "narration_start": 9.0,
+      "narration_end": 17.0,
+      "narration_text": "As the rotor spins, its magnetic field sweeps past copper coils. That changing flux pushes electrons back and forth \u2014 50 or 60 times per second. That's AC power, born from motion and magnetism.",
+      "reference_image_ids": [
+        "REF-003"
+      ],
+      "flow_generation_method": "Image-to-Video (REF-003) + Text-to-Video (field lines + sine wave)",
+      "transition_to_next": "Pull back from generator \u2192 power converter cabinet (REF-004)"
+    },
+    {
+      "scene_id": "S04",
+      "duration": 8.0,
+      "narration_start": 17.0,
+      "narration_end": 25.0,
+      "narration_text": "But turbine speed varies with wind. So the wild AC gets rectified to DC, then inverted back to perfect 60Hz AC \u2014 phase-locked to the grid. That's the secret: power electronics tame the wind into utility-grade electricity.",
+      "reference_image_ids": [
+        "REF-004"
+      ],
+      "flow_generation_method": "Image-to-Video (REF-004) + Text-to-Video (signal flow)",
+      "transition_to_next": "Pull back from cabinet \u2192 transmission lines \u2192 landscape (REF-001, REF-005)"
+    },
+    {
+      "scene_id": "S05",
+      "duration": 5.0,
+      "narration_start": 25.0,
+      "narration_end": 30.0,
+      "narration_text": "Next time you flip a switch \u2014 some of those electrons were pushed by wind across a magnetic field, tamed by power electronics, and delivered through the grid. That's not luck. That's engineering. Subscribe for more.",
+      "reference_image_ids": [
+        "REF-001",
+        "REF-005"
+      ],
+      "flow_generation_method": "Image-to-Video (REF-001, REF-005) + Text-to-Video (switch/bulb)",
+      "transition_to_next": "End \u2014 fade to black with channel logo"
+    }
+  ]
+}

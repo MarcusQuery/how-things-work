@@ -1,0 +1,78 @@
+{
+  "topic": "submarine_internet_cables",
+  "generated_at": "2026-12-10T20:06:14.702513",
+  "cues": [
+    {
+      "cue_id": "BGM-001",
+      "scene_id": "ALL",
+      "description": "Subtle lo-fi ambient background music",
+      "trigger": "at_timestamp",
+      "visual_cue": "video_start",
+      "timestamp": 0.0,
+      "duration": 22.4,
+      "relative_loudness_db": -24,
+      "file_suggestion": "assets/music/lofi_ambient_30s.wav",
+      "background_music": true
+    },
+    {
+      "cue_id": "SFX-001",
+      "scene_id": "S01",
+      "description": "Mechanical sound for establishing shot: submarine internet cables in it",
+      "trigger": "on_visual",
+      "visual_cue": "mechanical",
+      "timestamp": 0.5,
+      "duration": 3.0,
+      "relative_loudness_db": -12,
+      "file_suggestion": "assets/sfx/gear_whir.wav",
+      "background_music": false
+    },
+    {
+      "cue_id": "SFX-002",
+      "scene_id": "S02",
+      "description": "Mechanical sound for cutaway view: internal components revealed",
+      "trigger": "on_visual",
+      "visual_cue": "mechanical",
+      "timestamp": 4.9,
+      "duration": 3.0,
+      "relative_loudness_db": -12,
+      "file_suggestion": "assets/sfx/gear_whir.wav",
+      "background_music": false
+    },
+    {
+      "cue_id": "SFX-003",
+      "scene_id": "S03",
+      "description": "Mechanical sound for close-up: key mechanism in operation",
+      "trigger": "on_visual",
+      "visual_cue": "mechanical",
+      "timestamp": 9.3,
+      "duration": 3.0,
+      "relative_loudness_db": -12,
+      "file_suggestion": "assets/sfx/gear_whir.wav",
+      "background_music": false
+    },
+    {
+      "cue_id": "SFX-004",
+      "scene_id": "S04",
+      "description": "Whoosh sound for process flow: energy/input \u2192 transformation \u2192 outp",
+      "trigger": "on_visual",
+      "visual_cue": "whoosh",
+      "timestamp": 13.7,
+      "duration": 3.0,
+      "relative_loudness_db": -12,
+      "file_suggestion": "assets/sfx/air_whoosh.wav",
+      "background_music": false
+    },
+    {
+      "cue_id": "SFX-005",
+      "scene_id": "S05",
+      "description": "Mechanical sound for summary: complete system in context with cta",
+      "trigger": "on_visual",
+      "visual_cue": "mechanical",
+      "timestamp": 18.1,
+      "duration": 3.0,
+      "relative_loudness_db": -12,
+      "file_suggestion": "assets/sfx/gear_whir.wav",
+      "background_music": false
+    }
+  ]
+}

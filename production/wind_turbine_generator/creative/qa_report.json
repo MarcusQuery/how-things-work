@@ -1,0 +1,354 @@
+{
+  "topic": "wind turbine generator",
+  "slug": "wind_turbine_generator",
+  "generated_at": "2026-12-11 16:31:16.151795",
+  "total_checks": 86,
+  "passed": 40,
+  "failed": 0,
+  "warnings": 6,
+  "issues": [
+    {
+      "severity": "INFO",
+      "category": "Narrative Purpose",
+      "message": "Scene S01 has unique purpose: Hook: Contrast visible simplicity with hidden comp...",
+      "details": {},
+      "file_ref": "STORYBOARD.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Narrative Purpose",
+      "message": "Scene S02 has unique purpose: Discovery: Drivetrain architecture revealed...",
+      "details": {},
+      "file_ref": "STORYBOARD.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Narrative Purpose",
+      "message": "Scene S03 has unique purpose: Mechanism: Electromagnetic induction in action...",
+      "details": {},
+      "file_ref": "STORYBOARD.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Narrative Purpose",
+      "message": "Scene S04 has unique purpose: Deep Dive: Power electronics tame the wild wind...",
+      "details": {},
+      "file_ref": "STORYBOARD.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Narrative Purpose",
+      "message": "Scene S05 has unique purpose: Payoff: Connect to viewer's light switch...",
+      "details": {},
+      "file_ref": "STORYBOARD.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Visual Distinctness",
+      "message": "All 5 reference images have unique compositions",
+      "details": {},
+      "file_ref": "prompts/images/"
+    },
+    {
+      "severity": "INFO",
+      "category": "Camera Choreography",
+      "message": "Good variety: 5 movement types: {'1) Locked (0-3s). 2) Rack focus magnet\u2192coil (3-4s). 3) Slow orbit 10\u00b0 (4-8s).', 'Dolly forward 40m over 4s, slight crane up', 'Slow orbit 20\u00b0, signal flow arrows animate', 'Slow orbit 15\u00b0 over 5s, components animate in', '1) Tracking along lines (0-2s). 2) Macro on switch (2-3s). 3) Crane pull-back to wide (3-5s).'}",
+      "details": {},
+      "file_ref": "STORYBOARD.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Camera Choreography",
+      "message": "Good angle variety: 5 angles: {'Isometric, 30\u00b0 elevation, 45\u00b0 azimuth', 'Cutaway cabinet, isometric 30\u00b0', 'Low angle, 35mm, 50m from turbine', 'Macro, perpendicular to air gap, 5cm', 'Tracking along lines \u2192 macro switch \u2192 pull back to landscape'}",
+      "details": {},
+      "file_ref": "STORYBOARD.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Technical Accuracy",
+      "message": "Consistency rule enforced: Blade length and taper consistent across all views",
+      "details": {},
+      "file_ref": "VISUAL_BIBLE.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Technical Accuracy",
+      "message": "Consistency rule enforced: Hub geometry identical in exterior and cutaway views",
+      "details": {},
+      "file_ref": "VISUAL_BIBLE.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Technical Accuracy",
+      "message": "Consistency rule enforced: Gearbox ratio visually represented (small to large gears)",
+      "details": {},
+      "file_ref": "VISUAL_BIBLE.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Technical Accuracy",
+      "message": "Consistency rule enforced: Generator rotor/stator proportions consistent",
+      "details": {},
+      "file_ref": "VISUAL_BIBLE.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Technical Accuracy",
+      "message": "Consistency rule enforced: Tower taper and color consistent",
+      "details": {},
+      "file_ref": "VISUAL_BIBLE.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Technical Accuracy",
+      "message": "Consistency rule enforced: Magnetic field visualization style consistent",
+      "details": {},
+      "file_ref": "VISUAL_BIBLE.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Visual Consistency",
+      "message": "Primary color palette defined: ['#2D3A4A', '#4A4A4A', '#B87333']",
+      "details": {},
+      "file_ref": "VISUAL_BIBLE.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Flow Duration Match",
+      "message": "Scene S01 duration 4.0s compatible with 4s generation",
+      "details": {},
+      "file_ref": "prompts/google-flow/S01.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Flow Duration Match",
+      "message": "Scene S02 duration 5.0s compatible with 5s generation",
+      "details": {},
+      "file_ref": "prompts/google-flow/S02.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Flow Duration Match",
+      "message": "Scene S03 duration 8.0s compatible with 8s generation",
+      "details": {},
+      "file_ref": "prompts/google-flow/S03.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Flow Duration Match",
+      "message": "Scene S04 duration 8.0s compatible with 8s generation",
+      "details": {},
+      "file_ref": "prompts/google-flow/S04.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Flow Duration Match",
+      "message": "Scene S05 duration 5.0s compatible with 5s generation",
+      "details": {},
+      "file_ref": "prompts/google-flow/S05.md"
+    },
+    {
+      "severity": "WARNING",
+      "category": "Narration Sync",
+      "message": "Scene S01: narration (12.4s) vs scene (4.0s) diff: 8.4s",
+      "details": {
+        "words": 31,
+        "est_duration": 12.4,
+        "scene_duration": 4.0
+      },
+      "file_ref": "STORYBOARD.md"
+    },
+    {
+      "severity": "WARNING",
+      "category": "Narration Sync",
+      "message": "Scene S02: narration (12.0s) vs scene (5.0s) diff: 7.0s",
+      "details": {
+        "words": 30,
+        "est_duration": 12.0,
+        "scene_duration": 5.0
+      },
+      "file_ref": "STORYBOARD.md"
+    },
+    {
+      "severity": "WARNING",
+      "category": "Narration Sync",
+      "message": "Scene S03: narration (13.6s) vs scene (8.0s) diff: 5.6s",
+      "details": {
+        "words": 34,
+        "est_duration": 13.6,
+        "scene_duration": 8.0
+      },
+      "file_ref": "STORYBOARD.md"
+    },
+    {
+      "severity": "WARNING",
+      "category": "Narration Sync",
+      "message": "Scene S04: narration (14.8s) vs scene (8.0s) diff: 6.8s",
+      "details": {
+        "words": 37,
+        "est_duration": 14.8,
+        "scene_duration": 8.0
+      },
+      "file_ref": "STORYBOARD.md"
+    },
+    {
+      "severity": "WARNING",
+      "category": "Narration Sync",
+      "message": "Scene S05: narration (14.4s) vs scene (5.0s) diff: 9.4s",
+      "details": {
+        "words": 36,
+        "est_duration": 14.399999999999999,
+        "scene_duration": 5.0
+      },
+      "file_ref": "STORYBOARD.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Transition Logic",
+      "message": "SS01\u2192SS02: Match cut specified",
+      "details": {},
+      "file_ref": "STORYBOARD.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Transition Logic",
+      "message": "SS02\u2192SS03: Zoom into generator air gap (REF-002 \u2192 REF-003)",
+      "details": {},
+      "file_ref": "STORYBOARD.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Transition Logic",
+      "message": "SS03\u2192SS04: Pull back from generator \u2192 power converter cabinet (REF-004)",
+      "details": {},
+      "file_ref": "STORYBOARD.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Transition Logic",
+      "message": "SS04\u2192SS05: Pull back from cabinet \u2192 transmission lines \u2192 landscape (REF-001, REF-005)",
+      "details": {},
+      "file_ref": "STORYBOARD.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Sound Design",
+      "message": "Scene S01: 2 cues, BGM: True",
+      "details": {},
+      "file_ref": "STORYBOARD.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Sound Design",
+      "message": "Scene S02: 2 cues, BGM: False",
+      "details": {},
+      "file_ref": "STORYBOARD.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Sound Design",
+      "message": "Scene S03: 2 cues, BGM: False",
+      "details": {},
+      "file_ref": "STORYBOARD.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Sound Design",
+      "message": "Scene S04: 3 cues, BGM: False",
+      "details": {},
+      "file_ref": "STORYBOARD.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Sound Design",
+      "message": "Scene S05: 3 cues, BGM: True",
+      "details": {},
+      "file_ref": "STORYBOARD.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Sound Design",
+      "message": "BGM present: 2 cues, first at 0.0s",
+      "details": {},
+      "file_ref": "STORYBOARD.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Reference Mapping",
+      "message": "All 5 scene references have matching prompts, no unused prompts",
+      "details": {},
+      "file_ref": "STORYBOARD.md + prompts/images/"
+    },
+    {
+      "severity": "INFO",
+      "category": "Package Completeness",
+      "message": "Required file present: Story Blueprint",
+      "details": {},
+      "file_ref": "creative/STORY_BLUEPRINT.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Package Completeness",
+      "message": "Required file present: Visual Bible",
+      "details": {},
+      "file_ref": "creative/VISUAL_BIBLE.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Package Completeness",
+      "message": "Required file present: Storyboard",
+      "details": {},
+      "file_ref": "creative/STORYBOARD.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Package Completeness",
+      "message": "Required file present: Image Reference Index",
+      "details": {},
+      "file_ref": "creative/IMAGE_REFERENCE_INDEX.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Package Completeness",
+      "message": "Required file present: QA Report",
+      "details": {},
+      "file_ref": "creative/QA_REPORT.md"
+    },
+    {
+      "severity": "WARNING",
+      "category": "Package Completeness",
+      "message": "Required file missing: Narration",
+      "details": {},
+      "file_ref": "script/narration.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Package Completeness",
+      "message": "Required file present: Storyboard JSON",
+      "details": {},
+      "file_ref": "script/storyboard.json"
+    },
+    {
+      "severity": "INFO",
+      "category": "Package Completeness",
+      "message": "Required file present: Scene Manifest",
+      "details": {},
+      "file_ref": "script/scene_manifest.json"
+    },
+    {
+      "severity": "INFO",
+      "category": "Package Completeness",
+      "message": "Image prompts: 5 files",
+      "details": {},
+      "file_ref": "prompts/images/"
+    },
+    {
+      "severity": "INFO",
+      "category": "Package Completeness",
+      "message": "Flow prompts: 5 files",
+      "details": {},
+      "file_ref": "prompts/google-flow/"
+    }
+  ],
+  "overall_status": "WARNING"
+}

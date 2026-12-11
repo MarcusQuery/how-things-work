@@ -1,0 +1,342 @@
+{
+  "topic": "submarine internet cables",
+  "slug": "submarine_internet_cables",
+  "master_subject": "Submarine fiber-optic cable system",
+  "canonical_name": "Armored submarine fiber-optic cable",
+  "variants": [
+    "Armored shallow-water (double armor)",
+    "Lightweight deep-water (single armor)",
+    "Repeater housing (EDFA module)",
+    "Branching unit (splitter)",
+    "Landing station termination"
+  ],
+  "geometry": [
+    {
+      "name": "Optical fiber core",
+      "dimensions": "8-10 \u00b5m diameter",
+      "proportions": "1:12.5 vs cladding",
+      "shape": "Cylindrical",
+      "material": "Silica glass"
+    },
+    {
+      "name": "Cladding",
+      "dimensions": "125 \u00b5m diameter",
+      "proportions": "1:2 vs coating",
+      "shape": "Cylindrical",
+      "material": "Silica glass (lower index)"
+    },
+    {
+      "name": "Acrylate coating",
+      "dimensions": "245 \u00b5m diameter",
+      "proportions": "-",
+      "shape": "Cylindrical",
+      "material": "UV-cured acrylate"
+    },
+    {
+      "name": "Buffer tube",
+      "dimensions": "2-3 mm diameter",
+      "proportions": "-",
+      "shape": "Cylindrical",
+      "material": "PBT/PP thermoplastic"
+    },
+    {
+      "name": "Central strength member",
+      "dimensions": "3-5 mm diameter",
+      "proportions": "-",
+      "shape": "Cylindrical",
+      "material": "Steel wire or FRP"
+    },
+    {
+      "name": "Steel armor wires",
+      "dimensions": "2-4 mm diameter",
+      "proportions": "12-18 wires helical",
+      "shape": "Helical wrap",
+      "material": "Galvanized steel"
+    },
+    {
+      "name": "Copper power conductor",
+      "dimensions": "10-15 mm diameter",
+      "proportions": "-",
+      "shape": "Cylindrical",
+      "material": "Copper or aluminum"
+    },
+    {
+      "name": "Polyethylene sheath",
+      "dimensions": "20-30 mm diameter",
+      "proportions": "-",
+      "shape": "Cylindrical",
+      "material": "MDPE/HDPE"
+    },
+    {
+      "name": "EDFA repeater housing",
+      "dimensions": "~300mm L x 150mm Dia",
+      "proportions": "2:1",
+      "shape": "Cylindrical pressure vessel",
+      "material": "Titanium alloy / stainless steel"
+    }
+  ],
+  "materials": [
+    {
+      "name": "Silica glass (fiber core)",
+      "color_hex": "#E8E8F0",
+      "roughness": 0.02,
+      "reflectivity": 0.04,
+      "notes": "Nearly transparent, slight blue tint"
+    },
+    {
+      "name": "Silica glass (cladding)",
+      "color_hex": "#D0D0D0",
+      "roughness": 0.03,
+      "reflectivity": 0.05,
+      "notes": "Slightly lower index than core"
+    },
+    {
+      "name": "Acrylate coating",
+      "color_hex": "#B0B0B0",
+      "roughness": 0.15,
+      "reflectivity": 0.08,
+      "notes": "Matte, protective"
+    },
+    {
+      "name": "PBT buffer tube",
+      "color_hex": "#808080",
+      "roughness": 0.25,
+      "reflectivity": 0.1,
+      "notes": "Semi-matte engineering plastic"
+    },
+    {
+      "name": "Steel armor wires",
+      "color_hex": "#5A5A5A",
+      "roughness": 0.45,
+      "reflectivity": 0.65,
+      "notes": "Galvanized, slight surface texture"
+    },
+    {
+      "name": "Copper conductor",
+      "color_hex": "#B87333",
+      "roughness": 0.1,
+      "reflectivity": 0.85,
+      "notes": "Bright when fresh, oxidizes to green"
+    },
+    {
+      "name": "PE sheath",
+      "color_hex": "#1A1A2E",
+      "roughness": 0.3,
+      "reflectivity": 0.15,
+      "notes": "Matte black/blue, UV resistant"
+    },
+    {
+      "name": "Titanium repeater housing",
+      "color_hex": "#3A3A3A",
+      "roughness": 0.25,
+      "reflectivity": 0.4,
+      "notes": "Pressure-resistant, brushed finish"
+    },
+    {
+      "name": "Erbium-doped fiber (internal)",
+      "color_hex": "#E8E8FF",
+      "roughness": 0.02,
+      "reflectivity": 0.04,
+      "notes": "Pinkish glow when pumped"
+    }
+  ],
+  "color_palette": {
+    "primary": [
+      "#1A1A2E",
+      "#5A5A5A",
+      "#B87333"
+    ],
+    "accent": [
+      "#00D4FF",
+      "#FF6B35",
+      "#00FF88"
+    ],
+    "ui": [
+      "#FFFFFF",
+      "#FFD700",
+      "#FF4444"
+    ]
+  },
+  "lighting_presets": [
+    {
+      "name": "underwater_deep",
+      "color_temp_k": 4500,
+      "description": "Deep ocean ambient with caustics",
+      "key_direction": "Overhead (sun)",
+      "fill_ratio": 0.3,
+      "volumetric": true
+    },
+    {
+      "name": "underwater_shelf",
+      "color_temp_k": 6500,
+      "description": "Continental shelf with surface light",
+      "key_direction": "45\u00b0 from surface",
+      "fill_ratio": 0.5,
+      "volumetric": true
+    },
+    {
+      "name": "ship_deck",
+      "color_temp_k": 5600,
+      "description": "Harsh direct sunlight on deck",
+      "key_direction": "High overhead",
+      "fill_ratio": 0.2,
+      "volumetric": false
+    },
+    {
+      "name": "repeater_internal",
+      "color_temp_k": 5000,
+      "description": "Technical cutaway lighting",
+      "key_direction": "Even frontal",
+      "fill_ratio": 0.8,
+      "volumetric": false
+    },
+    {
+      "name": "fiber_macro",
+      "color_temp_k": 5500,
+      "description": "Dark-field + ring for macro",
+      "key_direction": "Ring + side accent",
+      "fill_ratio": 0.1,
+      "volumetric": false
+    }
+  ],
+  "environments": [
+    {
+      "name": "deep_ocean",
+      "description": "4000m depth, near-zero ambient light",
+      "lighting": {
+        "name": "underwater_deep",
+        "color_temp_k": 4500,
+        "description": "Deep ocean ambient with caustics",
+        "key_direction": "Overhead (sun)",
+        "fill_ratio": 0.3,
+        "volumetric": true
+      },
+      "atmosphere": "Volumetric scattering, bioluminescence particles, fine silt",
+      "scale_references": [
+        "Cable diameter (20-30mm)",
+        "ROV (2-3m)"
+      ]
+    },
+    {
+      "name": "continental_shelf",
+      "description": "100m depth, filtered blue-green light",
+      "lighting": {
+        "name": "underwater_shelf",
+        "color_temp_k": 6500,
+        "description": "Continental shelf with surface light",
+        "key_direction": "45\u00b0 from surface",
+        "fill_ratio": 0.5,
+        "volumetric": true
+      },
+      "atmosphere": "Visible surface caustics, marine life",
+      "scale_references": [
+        "Cable diameter",
+        "Diver (1.7m)"
+      ]
+    },
+    {
+      "name": "ship_deck",
+      "description": "Working deck, cable spooling equipment",
+      "lighting": {
+        "name": "ship_deck",
+        "color_temp_k": 5600,
+        "description": "Harsh direct sunlight on deck",
+        "key_direction": "High overhead",
+        "fill_ratio": 0.2,
+        "volumetric": false
+      },
+      "atmosphere": "Industrial, salt spray, safety markings",
+      "scale_references": [
+        "Shipping container (12m)",
+        "Human (1.7m)"
+      ]
+    },
+    {
+      "name": "landing_station",
+      "description": "Cable termination room, raised floor",
+      "lighting": {
+        "name": "repeater_internal",
+        "color_temp_k": 5000,
+        "description": "Technical cutaway lighting",
+        "key_direction": "Even frontal",
+        "fill_ratio": 0.8,
+        "volumetric": false
+      },
+      "atmosphere": "Clean industrial, cable trays, frames",
+      "scale_references": [
+        "Rack (2m)",
+        "Fiber patch panel"
+      ]
+    }
+  ],
+  "scale_references": {
+    "Cable diameter": "20-30mm (thumb-sized)",
+    "Fiber core": "8-10 \u00b5m (1/10 human hair)",
+    "Repeater": "300mm x 150mm (shoebox)",
+    "Laying ship": "100-150m length",
+    "Ocean depth": "4000m (abyssal plain)"
+  },
+  "camera_art_direction": {
+    "aspect_ratio": "9:16 vertical",
+    "style": "Cinematic engineering documentary \u2014 not explainer animation",
+    "depth_of_field": "Shallow for macro, deep for establishing",
+    "annotations": "Minimal, clean, technical font (IBM Plex Mono)",
+    "composition_rules": [
+      "Rule of thirds for establishing shots",
+      "Centered for technical cutaways",
+      "Leading lines for process flows",
+      "Negative space for scale"
+    ],
+    "color_grading": "Teal-orange split for underwater/industrial contrast"
+  },
+  "reference_relationships": [
+    {
+      "ref_id": "REF-001",
+      "subject": "Armored cable on ship deck",
+      "view_type": "Wide, low angle",
+      "derived_from": "Primary reference",
+      "used_in": "S01, S05"
+    },
+    {
+      "ref_id": "REF-002",
+      "subject": "Cable cross-section",
+      "view_type": "Cutaway, orthographic",
+      "derived_from": "Derived from REF-001 geometry",
+      "used_in": "S02"
+    },
+    {
+      "ref_id": "REF-003",
+      "subject": "Optical fiber core/cladding macro",
+      "view_type": "Extreme macro, dark field",
+      "derived_from": "New generation (zoom into REF-002)",
+      "used_in": "S03"
+    },
+    {
+      "ref_id": "REF-004",
+      "subject": "EDFA repeater module cutaway",
+      "view_type": "Isometric cutaway",
+      "derived_from": "New generation (technical ref)",
+      "used_in": "S04"
+    },
+    {
+      "ref_id": "REF-005",
+      "subject": "Landing station termination",
+      "view_type": "Wide environmental",
+      "derived_from": "Derived from REF-001 context",
+      "used_in": "S05"
+    }
+  ],
+  "consistency_rules": [
+    "Cable outer diameter NEVER changes between shots (always 20-30mm)",
+    "Steel armor color ALWAYS #5A5A5A (galvanized steel)",
+    "Copper conductor color ALWAYS #B87333 (fresh copper)",
+    "PE sheath color ALWAYS #1A1A2E (matte black/blue)",
+    "Fiber core/cladding ratio ALWAYS 1:12.5 (9\u00b5m:125\u00b5m)",
+    "Repeater housing geometry IDENTICAL across all views",
+    "Water color/clarity consistent within each environment",
+    "Lighting direction consistent within each scene",
+    "Laser light in fiber ONLY visible in macro view (REF-003)",
+    "No gears, drive shafts, bearings, or rotor/stator in cable visuals"
+  ],
+  "generated_at": "2026-12-11T16:31:30.753820"
+}

@@ -1,0 +1,8 @@
+<svg width="720" height="1280" viewBox="0 0 720 1280" xmlns="http://www.w3.org/2000/svg">
+  <rect width="720" height="1280" fill="#1a1a2e"/>
+  <path d="M360 100 L340 1180 L380 1180 L360 100" fill="#555" stroke="#777" stroke-width="2"/>
+  <ellipse cx="360" cy="200" rx="180" ry="20" fill="#fff" opacity="0.8"/>
+  <ellipse cx="360" cy="200" rx="160" ry="18" fill="#ddd"/>
+  <ellipse cx="360" cy="200" rx="40" ry="40" fill="#333"/>
+  <text x="360" y="1200" text-anchor="middle" fill="#fff" font-size="24" font-family="sans-serif">Wind Turbine - Exterior View</text>
+</svg>

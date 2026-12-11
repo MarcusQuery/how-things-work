@@ -1,0 +1,347 @@
+{
+  "topic": "led lighting",
+  "slug": "led_lighting",
+  "generated_at": "2026-12-11 16:25:53.124924",
+  "total_checks": 83,
+  "passed": 38,
+  "failed": 0,
+  "warnings": 7,
+  "issues": [
+    {
+      "severity": "INFO",
+      "category": "Narrative Purpose",
+      "message": "Scene S01 has unique purpose: Hook: Reveal the quantum magic inside every light ...",
+      "details": {},
+      "file_ref": "STORYBOARD.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Narrative Purpose",
+      "message": "Scene S02 has unique purpose: Discovery: The semiconductor sandwich that makes l...",
+      "details": {},
+      "file_ref": "STORYBOARD.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Narrative Purpose",
+      "message": "Scene S03 has unique purpose: Mechanism: Quantum confinement and photon birth...",
+      "details": {},
+      "file_ref": "STORYBOARD.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Narrative Purpose",
+      "message": "Scene S04 has unique purpose: Deep Dive: Phosphor conversion \u2014 blue becomes whit...",
+      "details": {},
+      "file_ref": "STORYBOARD.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Narrative Purpose",
+      "message": "Scene S05 has unique purpose: Payoff: From quantum cliff to your bedside lamp...",
+      "details": {},
+      "file_ref": "STORYBOARD.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Visual Distinctness",
+      "message": "All 5 reference images have unique compositions",
+      "details": {},
+      "file_ref": "prompts/images/"
+    },
+    {
+      "severity": "INFO",
+      "category": "Camera Choreography",
+      "message": "Good variety: 5 movement types: {'1) Locked (0-2s). 2) Slow pull back + rotate 20\u00b0 (2-5s). 3) Rack focus: phosphor particles \u2192 spectral graph (5-8s).', '1) Macro driver (0-1s). 2) Cut to package (1-2s). 3) Room wide (2-3s). 4) Crane pull-back through window (3-5s).', '1) Locked on well (0-2s). 2) Rack focus to wavefunction overlap (2-4s). 3) Slow orbit 15\u00b0 (4-6s). 4) Pull back to show all 5 wells (6-8s).', 'Smooth push through layers: phosphor \u2192 encapsulant \u2192 quantum wells', 'Static (subject animates: layer peel + carrier flow)'}",
+      "details": {},
+      "file_ref": "STORYBOARD.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Camera Choreography",
+      "message": "Good angle variety: 5 angles: {'Extreme macro, 100mm, 1mm from die surface', 'Extreme macro, dark field, perpendicular to well plane', 'Orthographic side view, 5mm from die edge', 'Sequence: Driver macro \u2192 LED package \u2192 room wide \u2192 window pull-back', 'Macro 50mm, angled 30\u00b0 to phosphor surface'}",
+      "details": {},
+      "file_ref": "STORYBOARD.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Technical Accuracy",
+      "message": "Consistency rule enforced: Quantum well thickness ALWAYS 3nm (5 wells \u00d7 3nm)",
+      "details": {},
+      "file_ref": "VISUAL_BIBLE.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Technical Accuracy",
+      "message": "Consistency rule enforced: Phosphor particle size ALWAYS 15\u00b5m (YAG:Ce)",
+      "details": {},
+      "file_ref": "VISUAL_BIBLE.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Technical Accuracy",
+      "message": "Consistency rule enforced: LED package dimensions ALWAYS 3.5\u00d73.5\u00d72mm",
+      "details": {},
+      "file_ref": "VISUAL_BIBLE.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Technical Accuracy",
+      "message": "Consistency rule enforced: Quantum well count ALWAYS 5 (InGaN/GaN MQWs)",
+      "details": {},
+      "file_ref": "VISUAL_BIBLE.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Technical Accuracy",
+      "message": "Consistency rule enforced: Photon wavelength ALWAYS 450nm (blue) from QWs",
+      "details": {},
+      "file_ref": "VISUAL_BIBLE.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Technical Accuracy",
+      "message": "Consistency rule enforced: Phosphor conversion ALWAYS blue\u2192yellow (450nm\u2192550-580nm)",
+      "details": {},
+      "file_ref": "VISUAL_BIBLE.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Technical Accuracy",
+      "message": "Consistency rule enforced: Package geometry IDENTICAL across REF-001, S01, S05",
+      "details": {},
+      "file_ref": "VISUAL_BIBLE.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Technical Accuracy",
+      "message": "Consistency rule enforced: Driver topology ALWAYS flyback with primary-side regulation",
+      "details": {},
+      "file_ref": "VISUAL_BIBLE.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Technical Accuracy",
+      "message": "Consistency rule enforced: No gears, rotors, stators, or mechanical rotation in LED visuals",
+      "details": {},
+      "file_ref": "VISUAL_BIBLE.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Technical Accuracy",
+      "message": "Consistency rule enforced: CCT range 2700K\u20136500K via phosphor thickness only",
+      "details": {},
+      "file_ref": "VISUAL_BIBLE.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Visual Consistency",
+      "message": "Primary color palette defined: ['#2D3A4A', '#4A4A4A', '#FFD700']",
+      "details": {},
+      "file_ref": "VISUAL_BIBLE.md"
+    },
+    {
+      "severity": "WARNING",
+      "category": "Narration Sync",
+      "message": "Scene S01: narration (9.6s) vs scene (4.0s) diff: 5.6s",
+      "details": {
+        "words": 24,
+        "est_duration": 9.6,
+        "scene_duration": 4.0
+      },
+      "file_ref": "STORYBOARD.md"
+    },
+    {
+      "severity": "WARNING",
+      "category": "Narration Sync",
+      "message": "Scene S02: narration (10.4s) vs scene (5.0s) diff: 5.4s",
+      "details": {
+        "words": 26,
+        "est_duration": 10.4,
+        "scene_duration": 5.0
+      },
+      "file_ref": "STORYBOARD.md"
+    },
+    {
+      "severity": "WARNING",
+      "category": "Narration Sync",
+      "message": "Scene S03: narration (11.6s) vs scene (8.0s) diff: 3.6s",
+      "details": {
+        "words": 29,
+        "est_duration": 11.6,
+        "scene_duration": 8.0
+      },
+      "file_ref": "STORYBOARD.md"
+    },
+    {
+      "severity": "WARNING",
+      "category": "Narration Sync",
+      "message": "Scene S04: narration (15.6s) vs scene (8.0s) diff: 7.6s",
+      "details": {
+        "words": 39,
+        "est_duration": 15.600000000000001,
+        "scene_duration": 8.0
+      },
+      "file_ref": "STORYBOARD.md"
+    },
+    {
+      "severity": "WARNING",
+      "category": "Narration Sync",
+      "message": "Scene S05: narration (15.6s) vs scene (5.0s) diff: 10.6s",
+      "details": {
+        "words": 39,
+        "est_duration": 15.600000000000001,
+        "scene_duration": 5.0
+      },
+      "file_ref": "STORYBOARD.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Transition Logic",
+      "message": "SS01\u2192SS02: Match cut specified",
+      "details": {},
+      "file_ref": "STORYBOARD.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Transition Logic",
+      "message": "SS02\u2192SS03: Macro zoom into single quantum well (REF-002 \u2192 REF-003)",
+      "details": {},
+      "file_ref": "STORYBOARD.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Transition Logic",
+      "message": "SS03\u2192SS04: Photon exits die \u2192 phosphor layer macro (REF-004)",
+      "details": {},
+      "file_ref": "STORYBOARD.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Transition Logic",
+      "message": "SS04\u2192SS05: Photon stream exits package \u2192 bulb \u2192 room (REF-001, REF-005)",
+      "details": {},
+      "file_ref": "STORYBOARD.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Sound Design",
+      "message": "Scene S01: 2 cues, BGM: True",
+      "details": {},
+      "file_ref": "STORYBOARD.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Sound Design",
+      "message": "Scene S02: 2 cues, BGM: False",
+      "details": {},
+      "file_ref": "STORYBOARD.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Sound Design",
+      "message": "Scene S03: 3 cues, BGM: False",
+      "details": {},
+      "file_ref": "STORYBOARD.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Sound Design",
+      "message": "Scene S04: 2 cues, BGM: False",
+      "details": {},
+      "file_ref": "STORYBOARD.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Sound Design",
+      "message": "Scene S05: 3 cues, BGM: True",
+      "details": {},
+      "file_ref": "STORYBOARD.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Sound Design",
+      "message": "BGM present: 2 cues, first at 0.0s",
+      "details": {},
+      "file_ref": "STORYBOARD.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Reference Mapping",
+      "message": "All 5 scene references have matching prompts, no unused prompts",
+      "details": {},
+      "file_ref": "STORYBOARD.md + prompts/images/"
+    },
+    {
+      "severity": "INFO",
+      "category": "Package Completeness",
+      "message": "Required file present: Story Blueprint",
+      "details": {},
+      "file_ref": "creative/STORY_BLUEPRINT.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Package Completeness",
+      "message": "Required file present: Visual Bible",
+      "details": {},
+      "file_ref": "creative/VISUAL_BIBLE.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Package Completeness",
+      "message": "Required file present: Storyboard",
+      "details": {},
+      "file_ref": "creative/STORYBOARD.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Package Completeness",
+      "message": "Required file present: Image Reference Index",
+      "details": {},
+      "file_ref": "creative/IMAGE_REFERENCE_INDEX.md"
+    },
+    {
+      "severity": "INFO",
+      "category": "Package Completeness",
+      "message": "Required file present: QA Report",
+      "details": {},
+      "file_ref": "creative/QA_REPORT.md"
+    },
+    {
+      "severity": "WARNING",
+      "category": "Package Completeness",
+      "message": "Required file missing: Narration",
+      "details": {},
+      "file_ref": "script/narration.md"
+    },
+    {
+      "severity": "WARNING",
+      "category": "Package Completeness",
+      "message": "Required file missing: Storyboard JSON",
+      "details": {},
+      "file_ref": "script/storyboard.json"
+    },
+    {
+      "severity": "INFO",
+      "category": "Package Completeness",
+      "message": "Required file present: Scene Manifest",
+      "details": {},
+      "file_ref": "script/scene_manifest.json"
+    },
+    {
+      "severity": "INFO",
+      "category": "Package Completeness",
+      "message": "Image prompts: 5 files",
+      "details": {},
+      "file_ref": "prompts/images/"
+    },
+    {
+      "severity": "INFO",
+      "category": "Package Completeness",
+      "message": "Flow prompts: 5 files",
+      "details": {},
+      "file_ref": "prompts/google-flow/"
+    }
+  ],
+  "overall_status": "WARNING"
+}

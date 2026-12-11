@@ -1,0 +1,66 @@
+{
+  "topic": "submarine internet cables",
+  "slug": "submarine_internet_cables",
+  "core_question": "How does a submarine internet cables actually work at the physical level?",
+  "curiosity_hook": "Every second, submarine internet cables handles 99% of intercontinental data \u2014 but almost no one knows how.",
+  "hook_visual": "Extreme close-up of the submarine internet cables's critical interface, then pull back to reveal scale",
+  "why_care": "Your video call, bank transfer, and this video all travel through fiber thinner than a hair at the bottom of the ocean.",
+  "central_mechanism": "The submarine internet cables operates through a precise sequence of energy conversion steps, each governed by fundamental physics principles.",
+  "beats": [
+    {
+      "name": "Hook",
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "purpose": "Create curiosity about invisible global infrastructure",
+      "key_revelation": "Your internet crosses oceans through glass thinner than hair",
+      "narration": "Right now, this video is traveling through a strand of glass at the bottom of the Atlantic.",
+      "visual_reveal": "Macro shot of fiber core \u2192 pull back to ocean floor cable"
+    },
+    {
+      "name": "Discovery",
+      "time_start": 4.0,
+      "time_end": 9.0,
+      "purpose": "Show what the cable actually is physically",
+      "key_revelation": "It's not one wire \u2014 it's a layered sandwich of protection",
+      "narration": "But it's not a single wire. It's a precision sandwich: steel armor, copper power, and at the center \u2014 hair-thin glass fibers.",
+      "visual_reveal": "Cutaway from ship deck cable \u2192 cross-section revealing layers"
+    },
+    {
+      "name": "Mechanism",
+      "time_start": 9.0,
+      "time_end": 17.0,
+      "purpose": "Explain light propagation and amplification",
+      "key_revelation": "Light bounces inside the fiber core for thousands of kilometers",
+      "narration": "Light doesn't travel straight \u2014 it bounces. Total internal reflection traps it in a 9-micron core. Every 80 kilometers, an erbium-doped amplifier rebuilds the signal without converting to electricity.",
+      "visual_reveal": "Laser pulse in fiber core \u2192 EDFA repeater cutaway"
+    },
+    {
+      "name": "Deep Dive",
+      "time_start": 17.0,
+      "time_end": 25.0,
+      "purpose": "Reveal the wavelength division multiplexing insight",
+      "key_revelation": "80+ channels on one fiber \u2014 each a different color of infrared",
+      "narration": "Here's the key: they don't send one signal. They send 80 simultaneously \u2014 each a slightly different infrared wavelength. One fiber becomes 80 lanes. That's how your 4K stream shares glass with a bank transfer and a billion other packets.",
+      "visual_reveal": "WDM spectrum visualization \u2192 multiple colored pulses in single fiber"
+    },
+    {
+      "name": "Payoff",
+      "time_start": 25.0,
+      "time_end": 30.0,
+      "purpose": "Resolve: the internet is physical, engineered, and remarkable",
+      "key_revelation": "Every click travels through engineered glass at light speed",
+      "narration": "So the next time you click a link \u2014 remember: your request just rode a rainbow of laser light through glass at the bottom of the ocean. That's not magic. That's engineering. Subscribe for more.",
+      "visual_reveal": "Global cable map \u2192 landing station \u2192 your device"
+    }
+  ],
+  "visual_reveal_strategy": "The moment the fiber cross-section reveals laser light propagating \u2014 making the invisible visible",
+  "constraints": [
+    "One central mechanism only",
+    "No fictional stories",
+    "Technical accuracy over drama",
+    "Visuals must match narration beat-for-beat",
+    "30 seconds \u00b1 2 seconds total",
+    "Vertical 9:16 composition throughout"
+  ],
+  "generated_at": "2026-12-11T16:31:30.752667"
+}

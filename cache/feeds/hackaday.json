@@ -1,0 +1,107 @@
+{
+  "fetched_at": "2026-12-11T04:21:17.770694",
+  "etag": "W/\"5dd963693f6c59eacac650ef7e3eb9bd\"",
+  "modified": "Fri, 11 Dec 2026 03:42:02 GMT",
+  "entries": [
+    {
+      "title": "Interfacing with Neurons Using an Artificial Post-Synaptic Neuron",
+      "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/artificial_post-synaptic_neuron_trung_et_al_sci_adv_2026.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>Interfacing electronics with biological neurons is not that easy due to how much of a divide there is between both worlds, yet with some ingenuity it&#8217;s possible to do so. <a class=\"read-more\" href=\"https://hackaday.com/2026/12/10/interfacing-with-neurons-using-an-artificial-post-synaptic-neuron/\">&#8230;read more</a>",
+      "url": "https://hackaday.com/2026/12/10/interfacing-with-neurons-using-an-artificial-post-synaptic-neuron/",
+      "published": "2026-12-11T03:00:25",
+      "guid": "https://hackaday.com/?p=1433614",
+      "tags": [
+        "Science",
+        "neurons"
+      ]
+    },
+    {
+      "title": "The Cheap Yellow Display Becomes A Frequency Generator",
+      "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/frequency-generator-featured.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>The Cheap Yellow Display, or CYD as it has become known, is a Chinese smart home controller board with a handy touchscreen that has become a faourite for many projects. <a class=\"read-more\" href=\"https://hackaday.com/2026/12/10/the-cheap-yellow-display-becomes-a-frequency-generator/\">&#8230;read more</a>",
+      "url": "https://hackaday.com/2026/12/10/the-cheap-yellow-display-becomes-a-frequency-generator/",
+      "published": "2026-12-11T00:00:05",
+      "guid": "https://hackaday.com/?p=1433757",
+      "tags": [
+        "Radio Hacks",
+        "CYD",
+        "frequency synthesis",
+        "LMX2594"
+      ]
+    },
+    {
+      "title": "A Kids\u2019 Console With a Friendly Interface",
+      "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/kids-console-featured.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>When making an electronic appliance for young children, attention often has to be paid to its interface. Over the years we&#8217;ve seen a variety of music players using physical tokens <a class=\"read-more\" href=\"https://hackaday.com/2026/12/10/a-kids-console-with-a-friendly-interface/\">&#8230;read more</a>",
+      "url": "https://hackaday.com/2026/12/10/a-kids-console-with-a-friendly-interface/",
+      "published": "2026-12-10T21:00:13",
+      "guid": "https://hackaday.com/?p=1433718",
+      "tags": [
+        "Games",
+        "console",
+        "kids console",
+        "NFC"
+      ]
+    },
+    {
+      "title": "Going Inside a Chinese Military Computer",
+      "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"533\" src=\"https://hackaday.com/wp-content/uploads/2026/12/programming-a-rare-chinese-military-cpu-b-n7qbd0gqq-webm-shot0001_featured.png?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>Not content to simply run the Chinese PLA&#8217;s open-source Kylin on a Western CPU, [Inkbox] has sourced a surplus (military?) motherboard to match the Shenwei / Sunway CPU that he <a class=\"read-more\" href=\"https://hackaday.com/2026/12/10/going-inside-a-chinese-military-computer/\">&#8230;read more</a>",
+      "url": "https://hackaday.com/2026/12/10/going-inside-a-chinese-military-computer/",
+      "published": "2026-12-10T19:30:51",
+      "guid": "https://hackaday.com/?p=1433652",
+      "tags": [
+        "computer hacks",
+        "Parts",
+        "architecture",
+        "computers",
+        "cpu",
+        "isa",
+        "kylin"
+      ]
+    },
+    {
+      "title": "Roman Space Telescope Opens Eyes, Starts New Era",
+      "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"484\" src=\"https://hackaday.com/wp-content/uploads/2026/09/RomanTelescope.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>On Monday NASA released the first images taken by the Nancy Grace Roman Space Telescope, the space agency&#8217;s latest deep-space observatory. Even though the telescope technically hasn&#8217;t finished its commissioning <a class=\"read-more\" href=\"https://hackaday.com/2026/12/10/roman-space-telescope-opens-eyes-starts-new-era/\">&#8230;read more</a>",
+      "url": "https://hackaday.com/2026/12/10/roman-space-telescope-opens-eyes-starts-new-era/",
+      "published": "2026-12-10T18:00:13",
+      "guid": "https://hackaday.com/?p=1433287",
+      "tags": [
+        "Hackaday Columns",
+        "Space",
+        "Hubble Space Telescope",
+        "james webb space telescope",
+        "jwst",
+        "Nancy Grace Roman",
+        "nancy grace roman space telescope"
+      ]
+    },
+    {
+      "title": "Understanding the Electrolyte Interphase of Lithium Metal Anodes",
+      "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"486\" src=\"https://hackaday.com/wp-content/uploads/2026/12/electrified_cryo-em_lithium_metal_anode_kim_et_al_sci_adv_2026.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>Rechargeable lithium metal batteries form a high power density alternative to contemporary lithium-ion battery chemistries, but so far they suffer from limited life cycles. In the case of lithium metal <a class=\"read-more\" href=\"https://hackaday.com/2026/12/10/understanding-the-electrolyte-interphase-of-lithium-metal-anodes/\">&#8230;read more</a>",
+      "url": "https://hackaday.com/2026/12/10/understanding-the-electrolyte-interphase-of-lithium-metal-anodes/",
+      "published": "2026-12-10T16:30:28",
+      "guid": "https://hackaday.com/?p=1433610",
+      "tags": [
+        "Battery Hacks",
+        "chemistry hacks",
+        "Science",
+        "lithium batteries",
+        "lithium metal"
+      ]
+    },
+    {
+      "title": "Grounded by a Router: One Friday Afternoon Change Stopped American Aviation",
+      "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"484\" src=\"https://hackaday.com/wp-content/uploads/2026/12/FAAgrounded.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>At about 3:30 in the afternoon Eastern time on Friday, November 13, the network that ties together American air traffic control started to come apart. Radar feeds and communications channels <a class=\"read-more\" href=\"https://hackaday.com/2026/12/10/grounded-by-a-router-one-friday-afternoon-change-stopped-american-aviation/\">&#8230;read more</a>",
+      "url": "https://hackaday.com/2026/12/10/grounded-by-a-router-one-friday-afternoon-change-stopped-american-aviation/",
+      "published": "2026-12-10T15:00:10",
+      "guid": "https://hackaday.com/?p=1432920",
+      "tags": [
+        "Current Events",
+        "Featured",
+        "Original Art",
+        "airlines",
+        "aviation",
+        "faa",
+        "routers",
+        "security"
+      ]
+    }
+  ]
+}

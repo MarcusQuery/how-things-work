@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:06,000
+Ever wondered how a wind turbine generator actually works? Wind pushes the blades, spinning a shaft.
+
+2
+00:00:06,000 --> 00:00:12,000
+Inside the nacelle, a gearbox increases rotation from 15 RPM to 1500 RPM for the generator.
+
+3
+00:00:12,000 --> 00:00:18,000
+Spinning magnets inside copper coils induce alternating current by Faraday's law.
+
+4
+00:00:18,000 --> 00:00:24,000
+Transformers step up voltage for efficient transmission across the power grid.
+
+5
+00:00:24,000 --> 00:00:30,000
+Wind to spin to magnets to current to grid to you. Subscribe for more!

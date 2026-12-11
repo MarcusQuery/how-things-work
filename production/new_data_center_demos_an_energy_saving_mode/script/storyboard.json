@@ -1,0 +1,95 @@
+{
+  "topic": "new data center demos an energy saving mode",
+  "total_duration": 30.0,
+  "scenes": [
+    {
+      "scene_id": "S01",
+      "order": 1,
+      "duration_seconds": 6.8,
+      "narration_text": "Ever wondered how a new data center demos an energy saving mode actually works? Aurora data center",
+      "narration_start": 0.0,
+      "narration_end": 6.8,
+      "visual_description": "Establishing shot: new data center demos an energy saving mode in its environment",
+      "camera_angle": "wide_establishing",
+      "camera_movement": "static",
+      "transition_to_next": "hard_cut",
+      "sound_effects": [],
+      "reference_image_ids": [
+        "REF-001"
+      ],
+      "flow_prompt_id": "S01"
+    },
+    {
+      "scene_id": "S02",
+      "order": 2,
+      "duration_seconds": 6.8,
+      "narration_text": "will automatically dial down electricity use when grid is strained by slowing, pausing, and delaying compute workloads",
+      "narration_start": 6.8,
+      "narration_end": 13.6,
+      "visual_description": "Cutaway view: Internal components revealed",
+      "camera_angle": "medium",
+      "camera_movement": "slow_push_in",
+      "transition_to_next": "hard_cut",
+      "sound_effects": [],
+      "reference_image_ids": [
+        "REF-002"
+      ],
+      "flow_prompt_id": "S02"
+    },
+    {
+      "scene_id": "S03",
+      "order": 3,
+      "duration_seconds": 6.8,
+      "narration_text": "96-megawatt facility uses emerald ai conductor software to orchestrate workloads Nvidia dsx flex architecture enables 20% power",
+      "narration_start": 13.6,
+      "narration_end": 20.4,
+      "visual_description": "Close-up: Key mechanism in operation",
+      "camera_angle": "close_up",
+      "camera_movement": "slow_pull_out",
+      "transition_to_next": "hard_cut",
+      "sound_effects": [],
+      "reference_image_ids": [
+        "REF-003"
+      ],
+      "flow_prompt_id": "S03"
+    },
+    {
+      "scene_id": "S04",
+      "order": 4,
+      "duration_seconds": 6.8,
+      "narration_text": "reduction on demand Gpus power-capped to throttle workloads Flexible data centers could reduce need for new power",
+      "narration_start": 20.4,
+      "narration_end": 27.2,
+      "visual_description": "Process flow: Energy/input \u2192 transformation \u2192 output",
+      "camera_angle": "extreme_close_up",
+      "camera_movement": "pan_left",
+      "transition_to_next": "hard_cut",
+      "sound_effects": [],
+      "reference_image_ids": [
+        "REF-004"
+      ],
+      "flow_prompt_id": "S04"
+    },
+    {
+      "scene_id": "S05",
+      "order": 5,
+      "duration_seconds": 2.8,
+      "narration_text": "plants and transmission lines That's how a new data center demos an energy saving mode works. Subscribe for more!",
+      "narration_start": 27.2,
+      "narration_end": 30.0,
+      "visual_description": "Summary: Complete system in context with CTA",
+      "camera_angle": "low_angle",
+      "camera_movement": "pan_right",
+      "transition_to_next": "fade_to_black",
+      "sound_effects": [],
+      "reference_image_ids": [
+        "REF-005"
+      ],
+      "flow_prompt_id": "S05"
+    }
+  ],
+  "narration_full": "Ever wondered how a new data center demos an energy saving mode actually works? Aurora data center will automatically dial down electricity use when grid is strained by slowing, pausing, and delaying compute workloads 96-megawatt facility uses emerald ai conductor software to orchestrate workloads Nvidia dsx flex architecture enables 20% power reduction on demand Gpus power-capped to throttle workloads Flexible data centers could reduce need for new power plants and transmission lines That's how a new data center demos an energy saving mode works. Subscribe for more!",
+  "word_count": 87,
+  "estimated_wpm": 174.0,
+  "generated_at": "2026-12-10T20:33:21.210147"
+}

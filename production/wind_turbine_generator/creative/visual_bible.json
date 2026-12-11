@@ -1,0 +1,283 @@
+{
+  "topic": "wind turbine generator",
+  "slug": "wind_turbine_generator",
+  "master_subject": "Wind turbine drivetrain and generator",
+  "canonical_name": "Utility-scale wind turbine generator",
+  "variants": [
+    "Rotor assembly (3-blade)",
+    "Nacelle exterior",
+    "Gearbox (3-stage planetary)",
+    "Generator (doubly-fed induction / permanent magnet)",
+    "Power converter cabinet"
+  ],
+  "geometry": [
+    {
+      "name": "Rotor blades",
+      "dimensions": "45-80m length",
+      "proportions": "Tapered airfoil",
+      "shape": "Airfoil profile",
+      "material": "GFRP/CFRP composite"
+    },
+    {
+      "name": "Hub",
+      "dimensions": "3-4m diameter",
+      "proportions": "-",
+      "shape": "Spheroidal",
+      "material": "Ductile iron"
+    },
+    {
+      "name": "Main shaft",
+      "dimensions": "300-500mm dia x 2-3m",
+      "proportions": "-",
+      "shape": "Cylindrical",
+      "material": "Forged alloy steel"
+    },
+    {
+      "name": "Gearbox",
+      "dimensions": "3-stage planetary",
+      "proportions": "1:100 ratio",
+      "shape": "Rectangular housing",
+      "material": "Cast iron / steel"
+    },
+    {
+      "name": "Generator rotor",
+      "dimensions": "1-2m diameter",
+      "proportions": "-",
+      "shape": "Cylindrical",
+      "material": "Electrical steel + magnets/copper"
+    },
+    {
+      "name": "Generator stator",
+      "dimensions": "1-2m diameter",
+      "proportions": "-",
+      "shape": "Cylindrical",
+      "material": "Electrical steel + copper windings"
+    },
+    {
+      "name": "Power converter",
+      "dimensions": "Cabinet 2x1x0.5m",
+      "proportions": "-",
+      "shape": "Rectangular",
+      "material": "Sheet steel enclosure"
+    },
+    {
+      "name": "Tower",
+      "dimensions": "80-120m height",
+      "proportions": "Tapered",
+      "shape": "Conical",
+      "material": "Steel plate / concrete"
+    }
+  ],
+  "materials": [
+    {
+      "name": "GFRP/CFRP blade",
+      "color_hex": "#E0E0E0",
+      "roughness": 0.2,
+      "reflectivity": 0.15,
+      "notes": "White/light gray, gelcoat finish"
+    },
+    {
+      "name": "Ductile iron hub",
+      "color_hex": "#4A4A4A",
+      "roughness": 0.5,
+      "reflectivity": 0.55,
+      "notes": "Machined surfaces, painted"
+    },
+    {
+      "name": "Forged steel shaft",
+      "color_hex": "#555555",
+      "roughness": 0.3,
+      "reflectivity": 0.6,
+      "notes": "Polished journals"
+    },
+    {
+      "name": "Cast iron gearbox",
+      "color_hex": "#3A3A3A",
+      "roughness": 0.4,
+      "reflectivity": 0.35,
+      "notes": "Machined flanges, painted"
+    },
+    {
+      "name": "Electrical steel laminations",
+      "color_hex": "#707070",
+      "roughness": 0.6,
+      "reflectivity": 0.2,
+      "notes": "Insulated, stacked"
+    },
+    {
+      "name": "Copper windings",
+      "color_hex": "#B87333",
+      "roughness": 0.1,
+      "reflectivity": 0.85,
+      "notes": "Enamel insulated"
+    },
+    {
+      "name": "NdFeB magnets",
+      "color_hex": "#1A1A1A",
+      "roughness": 0.3,
+      "reflectivity": 0.7,
+      "notes": "Nickel-coated, glossy black"
+    },
+    {
+      "name": "Tower steel",
+      "color_hex": "#4A4A4A",
+      "roughness": 0.35,
+      "reflectivity": 0.4,
+      "notes": "Galvanized or painted white"
+    }
+  ],
+  "color_palette": {
+    "primary": [
+      "#2D3A4A",
+      "#4A4A4A",
+      "#B87333"
+    ],
+    "accent": [
+      "#00BFFF",
+      "#FF8C00",
+      "#32CD32"
+    ],
+    "ui": [
+      "#FFFFFF",
+      "#FFD700",
+      "#FF4444"
+    ]
+  },
+  "lighting_presets": [
+    {
+      "name": "turbine_exterior",
+      "color_temp_k": 5600,
+      "description": "Daylight on white blades",
+      "key_direction": "45\u00b0 elevation",
+      "fill_ratio": 0.3,
+      "volumetric": false
+    },
+    {
+      "name": "nacelle_interior",
+      "color_temp_k": 5000,
+      "description": "Technical even lighting",
+      "key_direction": "Frontal + top",
+      "fill_ratio": 0.7,
+      "volumetric": false
+    },
+    {
+      "name": "generator_macro",
+      "color_temp_k": 5500,
+      "description": "Ring + accent for magnetic viz",
+      "key_direction": "Ring + side",
+      "fill_ratio": 0.2,
+      "volumetric": false
+    },
+    {
+      "name": "gearbox_cutaway",
+      "color_temp_k": 5000,
+      "description": "Edge highlights on cut faces",
+      "key_direction": "Perpendicular to cut",
+      "fill_ratio": 0.5,
+      "volumetric": false
+    }
+  ],
+  "environments": [
+    {
+      "name": "turbine_field",
+      "description": "Open terrain, multiple turbines",
+      "lighting": {
+        "name": "turbine_exterior",
+        "color_temp_k": 5600,
+        "description": "Daylight on white blades",
+        "key_direction": "45\u00b0 elevation",
+        "fill_ratio": 0.3,
+        "volumetric": false
+      },
+      "atmosphere": "Atmospheric perspective, ground clutter",
+      "scale_references": [
+        "Tower (80m)",
+        "Human (1.7m)",
+        "Container (12m)"
+      ]
+    },
+    {
+      "name": "nacelle_interior",
+      "description": "Compact machinery space",
+      "lighting": {
+        "name": "nacelle_interior",
+        "color_temp_k": 5000,
+        "description": "Technical even lighting",
+        "key_direction": "Frontal + top",
+        "fill_ratio": 0.7,
+        "volumetric": false
+      },
+      "atmosphere": "Technical, organized, labeled",
+      "scale_references": [
+        "Generator (1.5m)",
+        "Gearbox (1m)"
+      ]
+    }
+  ],
+  "scale_references": {
+    "Blade length": "45-80m (half football field)",
+    "Rotor diameter": "90-160m",
+    "Tower height": "80-120m (25-40 stories)",
+    "Generator": "1-2m diameter",
+    "Gearbox": "2x1x1m (car engine size)"
+  },
+  "camera_art_direction": {
+    "aspect_ratio": "9:16 vertical",
+    "style": "Cinematic engineering documentary \u2014 not explainer animation",
+    "depth_of_field": "Shallow for macro, deep for establishing",
+    "annotations": "Minimal, clean, technical font (IBM Plex Mono)",
+    "composition_rules": [
+      "Rule of thirds for establishing shots",
+      "Centered for technical cutaways",
+      "Leading lines for process flows",
+      "Negative space for scale"
+    ],
+    "color_grading": "Teal-orange split for sky/industrial contrast"
+  },
+  "reference_relationships": [
+    {
+      "ref_id": "REF-001",
+      "subject": "Turbine exterior in landscape",
+      "view_type": "Wide, low angle",
+      "derived_from": "Primary reference",
+      "used_in": "S01, S05"
+    },
+    {
+      "ref_id": "REF-002",
+      "subject": "Nacelle cutaway - drivetrain",
+      "view_type": "Isometric cutaway",
+      "derived_from": "Derived from REF-001",
+      "used_in": "S02"
+    },
+    {
+      "ref_id": "REF-003",
+      "subject": "Generator rotor/stator macro",
+      "view_type": "Extreme close-up",
+      "derived_from": "Zoom into REF-002",
+      "used_in": "S03"
+    },
+    {
+      "ref_id": "REF-004",
+      "subject": "Power converter cabinet",
+      "view_type": "Cutaway, schematic",
+      "derived_from": "New generation",
+      "used_in": "S04"
+    },
+    {
+      "ref_id": "REF-005",
+      "subject": "Grid connection / transmission",
+      "view_type": "Wide environmental",
+      "derived_from": "Context from REF-001",
+      "used_in": "S05"
+    }
+  ],
+  "consistency_rules": [
+    "Blade length and taper consistent across all views",
+    "Hub geometry identical in exterior and cutaway views",
+    "Gearbox ratio visually represented (small to large gears)",
+    "Generator rotor/stator proportions consistent",
+    "Tower taper and color consistent",
+    "Magnetic field visualization style consistent"
+  ],
+  "generated_at": "2026-12-11T16:31:16.083935"
+}

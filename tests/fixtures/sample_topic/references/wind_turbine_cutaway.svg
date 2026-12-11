@@ -1,0 +1,11 @@
+<svg width="720" height="1280" viewBox="0 0 720 1280" xmlns="http://www.w3.org/2000/svg">
+  <rect width="720" height="1280" fill="#1a1a2e"/>
+  <rect x="200" y="200" width="320" height="800" fill="#555" stroke="#777" stroke-width="2"/>
+  <rect x="250" y="250" width="220" height="150" fill="#B87333" stroke="#8B5A2B" stroke-width="1"/>
+  <text x="360" y="430" text-anchor="middle" fill="#fff" font-size="16" font-family="sans-serif">Generator (Copper)</text>
+  <rect x="250" y="500" width="220" height="200" fill="#111" stroke="#333" stroke-width="1"/>
+  <text x="360" y="620" text-anchor="middle" fill="#fff" font-size="16" font-family="sans-serif">Rotor (Magnets)</text>
+  <rect x="250" y="800" width="220" height="150" fill="#444" stroke="#666" stroke-width="1"/>
+  <text x="360" y="890" text-anchor="middle" fill="#fff" font-size="16" font-family="sans-serif">Gearbox</text>
+  <text x="360" y="1200" text-anchor="middle" fill="#fff" font-size="24" font-family="sans-serif">Wind Turbine - Cutaway View</text>
+</svg>

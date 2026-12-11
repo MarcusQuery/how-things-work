@@ -1,0 +1,291 @@
+{
+  "topic": "led lighting",
+  "slug": "led_lighting",
+  "total_duration": 30.0,
+  "scene_count": 5,
+  "scenes": [
+    {
+      "scene_id": "S01",
+      "order": 1,
+      "narrative_purpose": "Hook: Reveal the quantum magic inside every light bulb",
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "duration": 4.0,
+      "narration": "Right now, trillions of electrons are falling across a quantum cliff inside this bulb \u2014 and each fall emits a single photon of light.",
+      "opening_visual": "Macro shot: LED die surface. Electrons (blue) and holes (red) flow toward the active region. Camera pushes through phosphor layer \u2192 quantum wells.",
+      "main_action": "Electrons and holes accelerate toward InGaN quantum wells. Recombination flashes \u2014 photons born at the quantum level.",
+      "closing_visual": "Photons escape the die, hit yellow phosphor, emerge as white light. Pull back to reveal full LED package.",
+      "camera": {
+        "position": "Extreme macro, 100mm, 1mm from die surface",
+        "movement": "Smooth push through layers: phosphor \u2192 encapsulant \u2192 quantum wells",
+        "speed": "Steady 0.25mm/s virtual",
+        "lens": "Macro 100mm \u2192 50mm transition",
+        "focus": "Rack: phosphor surface \u2192 quantum well plane",
+        "framing": "Vertical 9:16, quantum well centered, phosphor above"
+      },
+      "reference_images": [
+        "REF-001"
+      ],
+      "flow_generation_method": "Image-to-Video (REF-001)",
+      "transition_to_next": "Match cut: photon leaving die \u2192 cross-section of LED package",
+      "sound_cues": [
+        {
+          "cue_id": "SFX-001",
+          "description": "Quantum 'pop' of photon emission (subtle)",
+          "trigger": "on_visual",
+          "timestamp": 0.5,
+          "duration": 0.1,
+          "relative_loudness_db": -12,
+          "file_suggestion": "assets/sfx/photon_pop.wav",
+          "background_music": false
+        },
+        {
+          "cue_id": "BGM-001",
+          "description": "Subtle crystalline ambient drone",
+          "trigger": "at_timestamp",
+          "timestamp": 0.0,
+          "duration": 30.0,
+          "relative_loudness_db": -28,
+          "file_suggestion": "assets/music/lofi_ambient_30s.wav",
+          "background_music": true
+        }
+      ],
+      "continuity_requirements": [
+        "Photon color #00D4FF (blue) consistent",
+        "Phosphor #FFD700 (YAG:Ce yellow)",
+        "Quantum well layers 2-3nm thick visually distinct"
+      ]
+    },
+    {
+      "scene_id": "S02",
+      "order": 2,
+      "narrative_purpose": "Discovery: The semiconductor sandwich that makes light",
+      "time_start": 4.0,
+      "time_end": 9.0,
+      "duration": 5.0,
+      "narration": "But it's not magic. It's a precision sandwich: n-type electrons, p-type holes, and between them \u2014 quantum wells thinner than a virus where light is born.",
+      "opening_visual": "Orthographic cross-section of LED die. Layers peel: sapphire substrate \u2192 n-GaN \u2192 InGaN/GaN MQWs (5 wells) \u2192 p-GaN \u2192 metal contact.",
+      "main_action": "Animated layer separation: each layer lifts to reveal quantum wells. Electrons flow down, holes flow up. They meet in the wells.",
+      "closing_visual": "Quantum wells centered. Labels: '2-3nm InGaN wells', 'GaN barriers', 'Electron-hole recombination here'.",
+      "camera": {
+        "position": "Orthographic side view, 5mm from die edge",
+        "movement": "Static (subject animates: layer peel + carrier flow)",
+        "speed": "Layer peel 1.5s, carrier animation loops",
+        "lens": "Orthographic / 50mm equivalent",
+        "focus": "Deep, all layers sharp",
+        "framing": "Vertical 9:16, cross-section 80% height, centered"
+      },
+      "reference_images": [
+        "REF-002"
+      ],
+      "flow_generation_method": "Image-to-Video (REF-002) + Text-to-Video (carrier animation)",
+      "transition_to_next": "Macro zoom into single quantum well (REF-002 \u2192 REF-003)",
+      "sound_cues": [
+        {
+          "cue_id": "SFX-002",
+          "description": "Layer separation 'click'",
+          "trigger": "on_visual",
+          "timestamp": 4.5,
+          "duration": 0.2,
+          "relative_loudness_db": -10,
+          "file_suggestion": "assets/sfx/layer_click.wav",
+          "background_music": false
+        },
+        {
+          "cue_id": "SFX-003",
+          "description": "Carrier flow whoosh (electrons + holes)",
+          "trigger": "on_visual",
+          "timestamp": 5.5,
+          "duration": 3.0,
+          "relative_loudness_db": -15,
+          "file_suggestion": "assets/sfx/carrier_flow.wav",
+          "background_music": false
+        }
+      ],
+      "continuity_requirements": [
+        "Layer colors: n-GaN #2D3A4A, MQWs #00D4FF, p-GaN #4A4A4A",
+        "5 quantum wells visible, 2-3nm each",
+        "Carrier flow direction consistent (electrons down, holes up)"
+      ]
+    },
+    {
+      "scene_id": "S03",
+      "order": 3,
+      "narrative_purpose": "Mechanism: Quantum confinement and photon birth",
+      "time_start": 9.0,
+      "time_end": 17.0,
+      "duration": 8.0,
+      "narration": "Inside each 3-nanometer well, quantum mechanics traps electrons and holes. Their wavefunctions overlap. When they recombine \u2014 bang \u2014 a blue photon is born. Billions of times per second.",
+      "opening_visual": "Extreme macro: Single InGaN quantum well (3nm). Electron wavefunction (blue cloud) and hole wavefunction (red cloud) overlap. Recombination event: photon emitted.",
+      "main_action": "1) Wavefunction overlap visualization. 2) Recombination event: photon emitted at bandgap energy (2.7eV \u2192 450nm blue). 3) Photon escapes well, travels through p-GaN. 4) Multiple quantum wells firing in sequence (staggered timing).",
+      "closing_visual": "Array of 5 quantum wells firing. Photons funnel toward surface. Label: '5 MQWs \u00d7 10\u00b9\u2079 recombinations/sec'.",
+      "camera": {
+        "position": "Extreme macro, dark field, perpendicular to well plane",
+        "movement": "1) Locked on well (0-2s). 2) Rack focus to wavefunction overlap (2-4s). 3) Slow orbit 15\u00b0 (4-6s). 4) Pull back to show all 5 wells (6-8s).",
+        "speed": "Orbit 3.75\u00b0/s, pull-back 1.5mm/s",
+        "lens": "Macro 200mm (1:0.5)",
+        "focus": "Rack: barrier \u2192 well center \u2192 adjacent well",
+        "framing": "Vertical 9:16, well horizontal center, photon trajectory diagonal"
+      },
+      "reference_images": [
+        "REF-003"
+      ],
+      "flow_generation_method": "Image-to-Video (REF-003)",
+      "transition_to_next": "Photon exits die \u2192 phosphor layer macro (REF-004)",
+      "sound_cues": [
+        {
+          "cue_id": "SFX-004",
+          "description": "Photon emission chime (450nm pitch)",
+          "trigger": "on_visual",
+          "timestamp": 10.0,
+          "duration": 0.1,
+          "relative_loudness_db": -8,
+          "file_suggestion": "assets/sfx/photon_chime.wav",
+          "background_music": false
+        },
+        {
+          "cue_id": "SFX-005",
+          "description": "MQW cascade rhythm (5 beats)",
+          "trigger": "on_visual",
+          "timestamp": 13.0,
+          "duration": 2.0,
+          "relative_loudness_db": -12,
+          "file_suggestion": "assets/sfx/mqw_rhythm.wav",
+          "background_music": false
+        },
+        {
+          "cue_id": "SFX-006",
+          "description": "Photon escape whoosh",
+          "trigger": "on_visual",
+          "timestamp": 16.0,
+          "duration": 0.5,
+          "relative_loudness_db": -10,
+          "file_suggestion": "assets/sfx/photon_escape.wav",
+          "background_music": false
+        }
+      ],
+      "continuity_requirements": [
+        "InGaN well #00D4FF, GaN barrier #2D3A4A",
+        "Photon wavelength 450nm visualized as #00D4FF",
+        "5 wells visible, staggered firing",
+        "No photon leakage into barriers"
+      ]
+    },
+    {
+      "scene_id": "S04",
+      "order": 4,
+      "narrative_purpose": "Deep Dive: Phosphor conversion \u2014 blue becomes white",
+      "time_start": 17.0,
+      "time_end": 25.0,
+      "duration": 8.0,
+      "narration": "But blue alone isn't white. The secret: a yellow phosphor blanket. Blue photons hit cerium-doped yttrium aluminum garnet \u2014 each collision spawns a yellow photon. Blue + yellow = white. Tuning the mix gives warm 2700K or cool 6500K.",
+      "opening_visual": "Macro: Blue photons (450nm) rain down on YAG:Ce phosphor layer. Each impact: blue in \u2192 yellow out (550-580nm). Stokes shift visualized.",
+      "main_action": "1) Blue photon absorption \u2192 Ce\u00b3\u207a excitation. 2) Yellow photon emission (550-580nm). 3) Unabsorbed blue + converted yellow mix. 4) CCT slider: 2700K (more phosphor) \u2192 6500K (less phosphor). 4) CRI visualization: R9 red fidelity.",
+      "closing_visual": "Phosphor layer glowing uniform white. Spectral power distribution overlay: blue peak + broad yellow hump. CRI 90+ badge.",
+      "camera": {
+        "position": "Macro 50mm, angled 30\u00b0 to phosphor surface",
+        "movement": "1) Locked (0-2s). 2) Slow pull back + rotate 20\u00b0 (2-5s). 3) Rack focus: phosphor particles \u2192 spectral graph (5-8s).",
+        "speed": "Pull back 1mm/s, rotation 6.6\u00b0/s",
+        "lens": "Macro 50mm \u2192 35mm (graph)",
+        "focus": "Rack: phosphor surface \u2192 spectral distribution",
+        "framing": "Vertical 9:16, phosphor left, graph right split"
+      },
+      "reference_images": [
+        "REF-004"
+      ],
+      "flow_generation_method": "Image-to-Video (REF-004) + Text-to-Video (spectral animation)",
+      "transition_to_next": "Photon stream exits package \u2192 bulb \u2192 room (REF-001, REF-005)",
+      "sound_cues": [
+        {
+          "cue_id": "SFX-007",
+          "description": "Phosphor conversion 'shimmer'",
+          "trigger": "on_visual",
+          "timestamp": 18.0,
+          "duration": 3.0,
+          "relative_loudness_db": -14,
+          "file_suggestion": "assets/sfx/phosphor_shimmer.wav",
+          "background_music": false
+        },
+        {
+          "cue_id": "SFX-008",
+          "description": "CCT slider 'tick' (2700K\u21926500K)",
+          "trigger": "on_visual",
+          "timestamp": 22.0,
+          "duration": 0.2,
+          "relative_loudness_db": -10,
+          "file_suggestion": "assets/sfx/cct_tick.wav",
+          "background_music": false
+        }
+      ],
+      "continuity_requirements": [
+        "YAG:Ce phosphor #FFD700, particle size 10-20\u00b5m visible",
+        "Blue photon #00D4FF, yellow photon #FFD700",
+        "Spectral graph: 450nm peak + 550-580nm broad hump"
+      ]
+    },
+    {
+      "scene_id": "S05",
+      "order": 5,
+      "narrative_purpose": "Payoff: From quantum cliff to your bedside lamp",
+      "time_start": 25.0,
+      "time_end": 30.0,
+      "duration": 5.0,
+      "narration": "Next time you flip a switch \u2014 remember: you just sent electrons tumbling down a quantum cliff, through five atom-thin traps, past a phosphor cloud, to light your room. That's not a bulb. That's quantum engineering. Subscribe for more.",
+      "opening_visual": "LED package \u2192 driver circuit (flyback) \u2192 AC mains. Light exits package, fills room. Cut to: finger on switch.",
+      "main_action": "1) Driver circuit animation: AC \u2192 PFC \u2192 flyback \u2192 constant current. 2) LED lights up. 3) Room fills with light. 4) Pull back: bedside lamp at 3AM. 5) Text: 'Quantum engineering. Not magic.'",
+      "closing_visual": "Bedside lamp glow. Pull back through window \u2192 city lights \u2192 starry sky. 'Every photon has a quantum origin.'",
+      "camera": {
+        "position": "Sequence: Driver macro \u2192 LED package \u2192 room wide \u2192 window pull-back",
+        "movement": "1) Macro driver (0-1s). 2) Cut to package (1-2s). 3) Room wide (2-3s). 4) Crane pull-back through window (3-5s).",
+        "speed": "Crane pull-back 3m/s virtual",
+        "lens": "100mm \u2192 35mm \u2192 16mm",
+        "focus": "Driver \u2192 package \u2192 room \u2192 stars",
+        "framing": "Vertical 9:16, vertical lines dominate (wires, lamp, window)"
+      },
+      "reference_images": [
+        "REF-001",
+        "REF-005"
+      ],
+      "flow_generation_method": "Image-to-Video (REF-001, REF-005) + Text-to-Video (driver animation)",
+      "transition_to_next": "End \u2014 fade to black with channel logo",
+      "sound_cues": [
+        {
+          "cue_id": "SFX-009",
+          "description": "Driver startup 'hum' (PFC + switching)",
+          "trigger": "on_visual",
+          "timestamp": 25.2,
+          "duration": 0.5,
+          "relative_loudness_db": -12,
+          "file_suggestion": "assets/sfx/driver_hum.wav",
+          "background_music": false
+        },
+        {
+          "cue_id": "SFX-010",
+          "description": "LED turn-on 'bloom'",
+          "trigger": "on_visual",
+          "timestamp": 26.0,
+          "duration": 0.3,
+          "relative_loudness_db": -8,
+          "file_suggestion": "assets/sfx/led_bloom.wav",
+          "background_music": false
+        },
+        {
+          "cue_id": "BGM-001",
+          "description": "Music resolve to major chord",
+          "trigger": "at_timestamp",
+          "timestamp": 25.0,
+          "duration": 5.0,
+          "relative_loudness_db": -20,
+          "file_suggestion": "assets/music/lofi_ambient_30s.wav",
+          "background_music": true
+        }
+      ],
+      "continuity_requirements": [
+        "LED package matches REF-001",
+        "Driver topology: flyback with primary-side regulation visible",
+        "Final frame holds for end screen"
+      ]
+    }
+  ],
+  "generated_at": "2026-12-11T16:25:34.393423"
+}

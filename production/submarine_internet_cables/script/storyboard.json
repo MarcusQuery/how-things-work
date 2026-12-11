@@ -1,0 +1,95 @@
+{
+  "topic": "submarine internet cables",
+  "total_duration": 22.4,
+  "scenes": [
+    {
+      "scene_id": "S01",
+      "order": 1,
+      "duration_seconds": 4.4,
+      "narration_text": "Ever wondered how a submarine internet cables actually works? A submarine",
+      "narration_start": 0.0,
+      "narration_end": 4.4,
+      "visual_description": "Establishing shot: submarine internet cables in its environment",
+      "camera_angle": "wide_establishing",
+      "camera_movement": "static",
+      "transition_to_next": "hard_cut",
+      "sound_effects": [],
+      "reference_image_ids": [
+        "REF-001"
+      ],
+      "flow_prompt_id": "S01"
+    },
+    {
+      "scene_id": "S02",
+      "order": 2,
+      "duration_seconds": 4.4,
+      "narration_text": "internet cables operates through a series of precisely engineered components. Each",
+      "narration_start": 4.4,
+      "narration_end": 8.8,
+      "visual_description": "Cutaway view: Internal components revealed",
+      "camera_angle": "medium",
+      "camera_movement": "slow_push_in",
+      "transition_to_next": "hard_cut",
+      "sound_effects": [],
+      "reference_image_ids": [
+        "REF-002"
+      ],
+      "flow_prompt_id": "S02"
+    },
+    {
+      "scene_id": "S03",
+      "order": 3,
+      "duration_seconds": 4.4,
+      "narration_text": "part plays a critical role in converting energy into useful work.",
+      "narration_start": 8.8,
+      "narration_end": 13.2,
+      "visual_description": "Close-up: Key mechanism in operation",
+      "camera_angle": "close_up",
+      "camera_movement": "slow_pull_out",
+      "transition_to_next": "hard_cut",
+      "sound_effects": [],
+      "reference_image_ids": [
+        "REF-003"
+      ],
+      "flow_prompt_id": "S03"
+    },
+    {
+      "scene_id": "S04",
+      "order": 4,
+      "duration_seconds": 4.4,
+      "narration_text": "The mechanism relies on fundamental physics principles that have been refined",
+      "narration_start": 13.2,
+      "narration_end": 17.6,
+      "visual_description": "Process flow: Energy/input \u2192 transformation \u2192 output",
+      "camera_angle": "extreme_close_up",
+      "camera_movement": "pan_left",
+      "transition_to_next": "hard_cut",
+      "sound_effects": [],
+      "reference_image_ids": [
+        "REF-004"
+      ],
+      "flow_prompt_id": "S04"
+    },
+    {
+      "scene_id": "S05",
+      "order": 5,
+      "duration_seconds": 4.8,
+      "narration_text": "over decades. That's how a submarine internet cables works. Subscribe for more!",
+      "narration_start": 17.6,
+      "narration_end": 22.4,
+      "visual_description": "Summary: Complete system in context with CTA",
+      "camera_angle": "low_angle",
+      "camera_movement": "pan_right",
+      "transition_to_next": "fade_to_black",
+      "sound_effects": [],
+      "reference_image_ids": [
+        "REF-005"
+      ],
+      "flow_prompt_id": "S05"
+    }
+  ],
+  "narration_full": "Ever wondered how a submarine internet cables actually works? A submarine internet cables operates through a series of precisely engineered components. Each part plays a critical role in converting energy into useful work. The mechanism relies on fundamental physics principles that have been refined over decades. That's how a submarine internet cables works. Subscribe for more!",
+  "word_count": 56,
+  "estimated_wpm": 150.0,
+  "generated_at": "2026-12-10T20:02:45.316301"
+}

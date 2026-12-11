@@ -1,0 +1,252 @@
+project:
+  name: "How Things Work"
+  output_resolution: "720x1280"
+  target_fps: 30
+  target_duration_seconds: 30
+  aspect_ratio: "9:16"
+
+feeds:
+  - name: "hacker_news"
+    url: "https://hnrss.org/frontpage"
+    type: "rss"
+    enabled: true
+    category: "tech"
+    keywords:
+      - "mechanism"
+      - "engine"
+      - "turbine"
+      - "generator"
+      - "how it works"
+      - "engineering"
+      - "compressor"
+      - "pump"
+      - "valve"
+      - "gearbox"
+      - "rotor"
+      - "stator"
+      - "induction"
+      - "faraday"
+    weight: 1.0
+    max_items: 50
+
+  - name: "ars_technica_science"
+    url: "https://feeds.arstechnica.com/arstechnica/science"
+    type: "rss"
+    enabled: true
+    category: "science"
+    keywords:
+      - "mechanism"
+      - "engine"
+      - "turbine"
+      - "generator"
+      - "how it works"
+      - "physics"
+      - "thermodynamics"
+      - "fluid dynamics"
+    weight: 1.2
+    max_items: 30
+
+  - name: "ieee_spectrum"
+    url: "https://spectrum.ieee.org/rss/fulltext"
+    type: "rss"
+    enabled: true
+    category: "engineering"
+    keywords:
+      - "motor"
+      - "generator"
+      - "transformer"
+      - "power electronics"
+      - "renewable energy"
+      - "grid"
+      - "transmission"
+    weight: 1.5
+    max_items: 30
+
+  - name: "nasa_news"
+    url: "https://www.nasa.gov/rss/dyn/breaking_news.rss"
+    type: "rss"
+    enabled: true
+    category: "space"
+    keywords:
+      - "engine"
+      - "propulsion"
+      - "turbine"
+      - "compressor"
+      - "heat exchanger"
+      - "life support"
+    weight: 1.3
+    max_items: 20
+
+  - name: "mit_news"
+    url: "https://news.mit.edu/rss/feed"
+    type: "rss"
+    enabled: true
+    category: "research"
+    keywords:
+      - "mechanism"
+      - "engine"
+      - "robot"
+      - "actuator"
+      - "sensor"
+      - "materials"
+    weight: 1.2
+    max_items: 20
+
+  - name: "hackaday"
+    url: "https://hackaday.com/blog/feed/"
+    type: "rss"
+    enabled: true
+    category: "hardware"
+    keywords:
+      - "teardown"
+      - "how it works"
+      - "reverse engineering"
+      - "mechanism"
+      - "gearbox"
+      - "motor"
+    weight: 1.1
+    max_items: 30
+
+  - name: "engineering_com"
+    url: "https://www.engineering.com/rss/feeds/all"
+    type: "rss"
+    enabled: true
+    category: "engineering"
+    keywords:
+      - "mechanism"
+      - "machine"
+      - "engine"
+      - "turbine"
+      - "pump"
+      - "valve"
+      - "bearing"
+    weight: 1.0
+    max_items: 30
+
+  - name: "popular_mechanics"
+    url: "https://www.popularmechanics.com/rss/"
+    type: "rss"
+    enabled: true
+    category: "mechanics"
+    keywords:
+      - "how it works"
+      - "engine"
+      - "transmission"
+      - "differential"
+      - "brake"
+      - "suspension"
+    weight: 1.0
+    max_items: 20
+
+  - name: "smithsonian"
+    url: "https://www.smithsonianmag.com/rss/"
+    type: "rss"
+    enabled: true
+    category: "science"
+    keywords:
+      - "invention"
+      - "engineering"
+      - "mechanism"
+      - "technology history"
+    weight: 0.9
+    max_items: 15
+
+research:
+  lookback_days: 7
+  min_relevance_score: 0.3
+  max_candidates_per_week: 20
+  cache_dir: "cache/feeds"
+  cache_ttl_hours: 24
+  request_timeout_seconds: 30
+  max_retries: 3
+  retry_backoff_seconds: 5
+  user_agent: "HowThingsWork/1.0 (+https://github.com/example/how-things-work)"
+
+scoring:
+  keyword_match_weight: 0.5
+  recency_weight: 0.3
+  feed_authority_weight: 0.2
+  recency_half_life_days: 3
+  max_keyword_matches: 10
+
+tts:
+  engine: "piper"
+  voice: "en_US-lessac-medium"
+  sample_rate: 44100
+  output_format: "wav"
+  chunk_by_scene: true
+  silence_between_chunks_ms: 500
+  piper:
+    binary_path: "piper"
+    model_dir: "models/piper"
+    length_scale: 1.0
+    noise_scale: 0.667
+    noise_w_scale: 0.8
+  coqui:
+    model_name: "tts_models/multilingual/multi-dataset/xtts_v2"
+    speaker_wav: ""
+    language: "en"
+  espeak:
+    voice: "en-us"
+    speed: 175
+    pitch: 50
+    gap: 10
+
+video:
+  target_resolution: "720x1280"
+  fps: 30
+  codec: "libx264"
+  audio_codec: "aac"
+  crf: 20
+  preset: "medium"
+  pix_fmt: "yuv420p"
+  movflags: "+faststart"
+  profile: "high"
+  level: "4.1"
+
+assembly:
+  transition_type: "cut"
+  crossfade_duration: 0.3
+  narration_lufs: -16
+  music_duck_db: -24
+  sfx_loudness_db: -12
+  normalize_audio: true
+  subtitle:
+    enabled: true
+    font_size: 48
+    font_color: "white"
+    outline_color: "black"
+    outline_width: 2
+    position: "bottom"
+    margin_v: 100
+    max_chars_per_line: 32
+    max_lines: 2
+
+paths:
+  production_root: "production"
+  outputs_root: "outputs"
+  assets_root: "assets"
+  reference_fallbacks: "assets/diagrams"
+  sound_effects: "assets/sfx"
+  music: "assets/music"
+  cache_root: "cache"
+  logs_root: "logs"
+  temp_root: "tmp"
+
+llm:
+  enabled: false
+  provider: "kilo"
+  model: "kilo-auto/free"
+  temperature: 0.1
+  max_tokens: 4096
+  timeout_seconds: 60
+
+logging:
+  level: "INFO"
+  format: "json"
+  file_enabled: true
+  file_path: "logs/how_things_work.log"
+  file_max_bytes: 10485760
+  file_backup_count: 5
+  console_enabled: true
+  console_format: "colored"

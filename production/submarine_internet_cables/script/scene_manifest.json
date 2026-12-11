@@ -1,0 +1,69 @@
+{
+  "topic": "submarine_internet_cables",
+  "total_duration": 30.0,
+  "scenes": [
+    {
+      "scene_id": "S01",
+      "duration": 4.0,
+      "narration_start": 0.0,
+      "narration_end": 4.0,
+      "narration_text": "Right now, this video is traveling through a strand of glass at the bottom of the Atlantic.",
+      "reference_image_ids": [
+        "REF-001"
+      ],
+      "flow_generation_method": "Image-to-Video (REF-001)",
+      "transition_to_next": "Match cut: Cable entering water \u2192 underwater cross-section"
+    },
+    {
+      "scene_id": "S02",
+      "duration": 5.0,
+      "narration_start": 4.0,
+      "narration_end": 9.0,
+      "narration_text": "But it's not a single wire. It's a precision sandwich: steel armor, copper power, and at the center \u2014 hair-thin glass fibers.",
+      "reference_image_ids": [
+        "REF-002"
+      ],
+      "flow_generation_method": "Image-to-Video (REF-002) + Text-to-Video for layer animation",
+      "transition_to_next": "Macro zoom into single fiber core (REF-002 \u2192 REF-003)"
+    },
+    {
+      "scene_id": "S03",
+      "duration": 8.0,
+      "narration_start": 9.0,
+      "narration_end": 17.0,
+      "narration_text": "Light doesn't travel straight \u2014 it bounces. Total internal reflection traps it in a 9-micron core. Every 80 kilometers, an erbium-doped amplifier rebuilds the signal without converting to electricity.",
+      "reference_image_ids": [
+        "REF-003",
+        "REF-004"
+      ],
+      "flow_generation_method": "Image-to-Video (REF-003) + Image-to-Video (REF-004)",
+      "transition_to_next": "WDM visualization: pulse splits into colored channels \u2192 map view"
+    },
+    {
+      "scene_id": "S04",
+      "duration": 8.0,
+      "narration_start": 17.0,
+      "narration_end": 25.0,
+      "narration_text": "Here's the key: they don't send one signal. They send 80 simultaneously \u2014 each a slightly different infrared wavelength. One fiber becomes 80 lanes. That's how your 4K stream shares glass with a bank transfer and a billion other packets.",
+      "reference_image_ids": [
+        "REF-003",
+        "REF-005"
+      ],
+      "flow_generation_method": "Image-to-Video (REF-003) + Text-to-Video (map animation)",
+      "transition_to_next": "Crane down from globe to landing station (REF-005)"
+    },
+    {
+      "scene_id": "S05",
+      "duration": 5.0,
+      "narration_start": 25.0,
+      "narration_end": 30.0,
+      "narration_text": "So the next time you click a link \u2014 remember: your request just rode a rainbow of laser light through glass at the bottom of the ocean. That's not magic. That's engineering. Subscribe for more.",
+      "reference_image_ids": [
+        "REF-001",
+        "REF-005"
+      ],
+      "flow_generation_method": "Image-to-Video (REF-001, REF-005) + Text-to-Video (device/globe)",
+      "transition_to_next": "End \u2014 fade to black with channel logo"
+    }
+  ]
+}

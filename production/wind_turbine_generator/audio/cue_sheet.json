@@ -1,0 +1,54 @@
+{
+  "topic": "wind_turbine_generator",
+  "generated_at": "2026-12-10T19:00:00",
+  "cues": [
+    {
+      "cue_id": "BGM-001",
+      "scene_id": "ALL",
+      "description": "Subtle lo-fi ambient background music",
+      "trigger": "at_timestamp",
+      "visual_cue": "video_start",
+      "timestamp": 0.0,
+      "duration": 30.0,
+      "relative_loudness_db": -24,
+      "file_suggestion": "assets/music/lofi_ambient_30s.wav",
+      "background_music": true
+    },
+    {
+      "cue_id": "SFX-001",
+      "scene_id": "S01",
+      "description": "Wind ambience for exterior shot",
+      "trigger": "on_visual",
+      "visual_cue": "wind",
+      "timestamp": 0.5,
+      "duration": 5.0,
+      "relative_loudness_db": -12,
+      "file_suggestion": "assets/sfx/wind_ambience.wav",
+      "background_music": false
+    },
+    {
+      "cue_id": "SFX-002",
+      "scene_id": "S02",
+      "description": "Mechanical whir for gearbox",
+      "trigger": "on_visual",
+      "visual_cue": "mechanical",
+      "timestamp": 6.5,
+      "duration": 5.0,
+      "relative_loudness_db": -12,
+      "file_suggestion": "assets/sfx/gear_whir.wav",
+      "background_music": false
+    },
+    {
+      "cue_id": "SFX-003",
+      "scene_id": "S03",
+      "description": "Electrical hum for generator",
+      "trigger": "on_visual",
+      "visual_cue": "electrical",
+      "timestamp": 12.5,
+      "duration": 5.0,
+      "relative_loudness_db": -12,
+      "file_suggestion": "assets/sfx/electrical_hum.wav",
+      "background_music": false
+    }
+  ]
+}

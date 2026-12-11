@@ -1,0 +1,63 @@
+{
+  "topic": "wind turbine generator",
+  "slug": "wind_turbine_generator",
+  "references": [
+    {
+      "ref_id": "REF-001",
+      "purpose": "Establish turbine at scale in landscape",
+      "subject": "Utility-scale wind turbine in open terrain, golden hour",
+      "view_type": "Wide, low angle (15\u00b0 up), slight off-center",
+      "scenes": [
+        "S01",
+        "S05"
+      ],
+      "status": "Required",
+      "composition_req": "Rule of thirds: nacelle at upper-left intersection. Blades form dynamic diagonals. Horizon at 1/3."
+    },
+    {
+      "ref_id": "REF-002",
+      "purpose": "Reveal complete drivetrain architecture",
+      "subject": "Nacelle cutaway: Rotor \u2192 main shaft \u2192 3-stage planetary gearbox \u2192 generator",
+      "view_type": "Exploded isometric, 30\u00b0 elevation, 45\u00b0 azimuth",
+      "scenes": [
+        "S02"
+      ],
+      "status": "Required",
+      "composition_req": "Symmetrical vertical stack. Rotation arrows: 15 RPM \u2192 1500 RPM \u2192 60Hz. Gear ratio labels."
+    },
+    {
+      "ref_id": "REF-003",
+      "purpose": "Show electromagnetic induction at air gap",
+      "subject": "Generator air gap macro: Rotor magnets (NdFeB) passing stator teeth. Magnetic field lines animated.",
+      "view_type": "Extreme macro, perpendicular to air gap",
+      "scenes": [
+        "S03"
+      ],
+      "status": "Required",
+      "composition_req": "Air gap centered. Magnet approaching tooth at 1/3. Sine wave bottom 20%."
+    },
+    {
+      "ref_id": "REF-004",
+      "purpose": "Show power converter signal flow",
+      "subject": "Power converter cabinet cutaway: Rectifier \u2192 DC link \u2192 Inverter \u2192 Filter \u2192 Grid",
+      "view_type": "Cutaway cabinet, slight isometric 20\u00b0",
+      "scenes": [
+        "S04"
+      ],
+      "status": "Required",
+      "composition_req": "Left-to-right flow. Signal overlay: Wild AC \u2192 Rectifier \u2192 DC \u2192 IGBT PWM \u2192 60Hz sine \u2192 Grid sync scope. Green checkmark."
+    },
+    {
+      "ref_id": "REF-005",
+      "purpose": "Show grid connection to home",
+      "subject": "Transmission lines \u2192 substation \u2192 distribution \u2192 neighborhood transformer \u2192 home service drop \u2192 light switch",
+      "view_type": "Sequence: Wide TX \u2192 Substation \u2192 Distro \u2192 Pole \u2192 Switch macro \u2192 Landscape pull-back",
+      "scenes": [
+        "S05"
+      ],
+      "status": "Required",
+      "composition_req": "Vertical lines dominate (lines, poles, switch). Final pull-back centers turbine array."
+    }
+  ],
+  "generated_at": "2026-12-11 16:31:16.099067"
+}

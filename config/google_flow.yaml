@@ -1,0 +1,15 @@
+model: "veo-2"
+supported_durations: [4, 5, 8]
+max_resolution: "1080x1920"
+aspect_ratio: "9:16"
+credits_per_generation:
+  video_4s: 15
+  video_5s: 18
+  video_8s: 25
+  image: 2
+daily_limits:
+  video_credits: 100
+  image_credits: 50
+reference_image_support: true
+last_verified: "2026-12-10"
+notes: "Free tier limits as of verification date. Check current Flow UI for updates."

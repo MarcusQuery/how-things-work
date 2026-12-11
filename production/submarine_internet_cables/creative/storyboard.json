@@ -1,0 +1,293 @@
+{
+  "topic": "submarine internet cables",
+  "slug": "submarine_internet_cables",
+  "total_duration": 30.0,
+  "scene_count": 5,
+  "scenes": [
+    {
+      "scene_id": "S01",
+      "order": 1,
+      "narrative_purpose": "Hook: Reveal the invisible global infrastructure",
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "duration": 4.0,
+      "narration": "Right now, this video is traveling through a strand of glass at the bottom of the Atlantic.",
+      "opening_visual": "Macro shot: 9-micron fiber core, laser pulse visible. Camera pulls back through layers: coating \u2192 buffer \u2192 armor \u2192 PE sheath \u2192 ocean water.",
+      "main_action": "Continuous pull-back from macro fiber core to armored cable on ocean floor, revealing scale.",
+      "closing_visual": "Wide shot: Cable disappearing into dark ocean, ROV in distance for scale.",
+      "camera": {
+        "position": "Macro, 50mm equiv, 2cm from fiber end-face",
+        "movement": "Smooth pull-back + dolly out (continuous 4s)",
+        "speed": "Slow, steady (covers 2cm \u2192 10m virtual distance)",
+        "lens": "Macro \u2192 wide transition (24mm equiv at end)",
+        "focus": "Rack from core center \u2192 cable exterior \u2192 environment",
+        "framing": "Vertical 9:16, centered fiber \u2192 rule of thirds cable"
+      },
+      "reference_images": [
+        "REF-001"
+      ],
+      "flow_generation_method": "Image-to-Video (REF-001)",
+      "transition_to_next": "Match cut: Cable entering water \u2192 underwater cross-section",
+      "sound_cues": [
+        {
+          "cue_id": "SFX-001",
+          "description": "Ocean ambient + ship engine rumble",
+          "trigger": "on_visual",
+          "timestamp": 0.0,
+          "duration": 4.0,
+          "relative_loudness_db": -18,
+          "file_suggestion": "assets/sfx/ocean_deep.wav",
+          "background_music": false
+        },
+        {
+          "cue_id": "BGM-001",
+          "description": "Subtle sub-bass drone",
+          "trigger": "at_timestamp",
+          "timestamp": 0.0,
+          "duration": 30.0,
+          "relative_loudness_db": -28,
+          "file_suggestion": "assets/music/lofi_ambient_30s.wav",
+          "background_music": true
+        }
+      ],
+      "continuity_requirements": [
+        "Cable color #1A1A2E consistent",
+        "Steel armor glint visible at 2.5s",
+        "Water clarity matches deep_ocean environment"
+      ]
+    },
+    {
+      "scene_id": "S02",
+      "order": 2,
+      "narrative_purpose": "Discovery: Reveal the cable's layered anatomy",
+      "time_start": 4.0,
+      "time_end": 9.0,
+      "duration": 5.0,
+      "narration": "But it's not a single wire. It's a precision sandwich: steel armor, copper power, and at the center \u2014 hair-thin glass fibers.",
+      "opening_visual": "Clean orthographic cross-section of armored cable. Layers peel apart like an onion: PE sheath \u2192 copper \u2192 steel armor \u2192 buffer tubes \u2192 fiber cores.",
+      "main_action": "Animated layer separation: each layer lifts away to reveal the next, pausing on fiber bundle.",
+      "closing_visual": "Fiber bundle centered, individual fibers visible. Label: '9 \u00b5m core / 125 \u00b5m cladding'.",
+      "camera": {
+        "position": "Orthographic, 30cm, side view",
+        "movement": "Static (layer separation is subject animation)",
+        "speed": "N/A",
+        "lens": "Orthographic / 50mm equiv",
+        "focus": "Deep, all layers sharp",
+        "framing": "Vertical 9:16, cross-section 80% height, centered"
+      },
+      "reference_images": [
+        "REF-002"
+      ],
+      "flow_generation_method": "Image-to-Video (REF-002) + Text-to-Video for layer animation",
+      "transition_to_next": "Macro zoom into single fiber core (REF-002 \u2192 REF-003)",
+      "sound_cues": [
+        {
+          "cue_id": "SFX-002",
+          "description": "Mechanical layer separation sounds",
+          "trigger": "on_visual",
+          "timestamp": 4.5,
+          "duration": 4.5,
+          "relative_loudness_db": -12,
+          "file_suggestion": "assets/sfx/layer_peel.wav",
+          "background_music": false
+        },
+        {
+          "cue_id": "SFX-003",
+          "description": "Subtle 'click' as fiber bundle locks center",
+          "trigger": "on_visual",
+          "timestamp": 8.5,
+          "duration": 0.5,
+          "relative_loudness_db": -10,
+          "file_suggestion": "assets/sfx/lock_click.wav",
+          "background_music": false
+        }
+      ],
+      "continuity_requirements": [
+        "Layer colors: PE #1A1A2E, Copper #B87333, Steel #5A5A5A",
+        "Fiber core/cladding ratio 1:12.5",
+        "Same cable geometry as REF-001"
+      ]
+    },
+    {
+      "scene_id": "S03",
+      "order": 3,
+      "narrative_purpose": "Mechanism: Light propagation and amplification",
+      "time_start": 9.0,
+      "time_end": 17.0,
+      "duration": 8.0,
+      "narration": "Light doesn't travel straight \u2014 it bounces. Total internal reflection traps it in a 9-micron core. Every 80 kilometers, an erbium-doped amplifier rebuilds the signal without converting to electricity.",
+      "opening_visual": "Extreme macro: Single fiber end-face. 1550nm laser pulse (visible blue proxy) enters core. Total internal reflection at core-cladding boundary.",
+      "main_action": "1) Laser pulse enters core \u2192 TIR visualization. 2) Pulse travels 80km (time-compressed). 3) EDFA repeater cutaway: pump laser \u2192 erbium fiber \u2192 signal gain. 4) Amplified pulse exits.",
+      "closing_visual": "Amplified pulse exits repeater, continues down fiber. WDM channels hinted (subtle color shift).",
+      "camera": {
+        "position": "Extreme macro, dark field, ring light",
+        "movement": "1) Locked on fiber end (0-2s). 2) Rack focus to core center + slow dolly (2-4s). 3) Cut to repeater isometric (4-6s). 4) Dolly back to fiber exit (6-8s)",
+        "speed": "Rack focus 1.5s, dolly 2s, cut, pull-back 1s",
+        "lens": "Macro 100mm \u2192 isometric 35mm \u2192 macro 100mm",
+        "focus": "Rack: cladding \u2192 core center \u2192 erbium fiber \u2192 output core",
+        "framing": "Vertical 9:16, fiber centered. Repeater: cutaway fills frame."
+      },
+      "reference_images": [
+        "REF-003",
+        "REF-004"
+      ],
+      "flow_generation_method": "Image-to-Video (REF-003) + Image-to-Video (REF-004)",
+      "transition_to_next": "WDM visualization: pulse splits into colored channels \u2192 map view",
+      "sound_cues": [
+        {
+          "cue_id": "SFX-004",
+          "description": "Laser pulse 'ping' (subtle)",
+          "trigger": "on_visual",
+          "timestamp": 10.0,
+          "duration": 0.2,
+          "relative_loudness_db": -8,
+          "file_suggestion": "assets/sfx/laser_ping.wav",
+          "background_music": false
+        },
+        {
+          "cue_id": "SFX-005",
+          "description": "EDFA pump laser hum + gain whoosh",
+          "trigger": "on_visual",
+          "timestamp": 13.0,
+          "duration": 2.0,
+          "relative_loudness_db": -14,
+          "file_suggestion": "assets/sfx/edfa_gain.wav",
+          "background_music": false
+        },
+        {
+          "cue_id": "SFX-006",
+          "description": "WDM channel separation chime",
+          "trigger": "on_visual",
+          "timestamp": 16.5,
+          "duration": 0.5,
+          "relative_loudness_db": -10,
+          "file_suggestion": "assets/sfx/wdm_chime.wav",
+          "background_music": false
+        }
+      ],
+      "continuity_requirements": [
+        "Fiber core #E8E8F0, cladding #D0D0D0",
+        "Laser pulse speed consistent (visual proxy for c/1.5)",
+        "EDFA housing #3A3A3A, erbium fiber #E8E8FF glow",
+        "Pulse never disperses or leaks into cladding"
+      ]
+    },
+    {
+      "scene_id": "S04",
+      "order": 4,
+      "narrative_purpose": "Deep Dive: Wavelength Division Multiplexing \u2014 80 lanes on one fiber",
+      "time_start": 17.0,
+      "time_end": 25.0,
+      "duration": 8.0,
+      "narration": "Here's the key: they don't send one signal. They send 80 simultaneously \u2014 each a slightly different infrared wavelength. One fiber becomes 80 lanes. That's how your 4K stream shares glass with a bank transfer and a billion other packets.",
+      "opening_visual": "Single fiber core. Laser pulse splits into 80 colored pulses (WDM channels). Each travels parallel without crossing.",
+      "main_action": "Spectral visualization: spectrum analyzer view \u2192 80 peaks. Pulse train shows channel separation. Map overlay: global traffic routes.",
+      "closing_visual": "Global submarine cable map. Pulses travel routes. Landing station appears.",
+      "camera": {
+        "position": "Macro fiber \u2192 spectral view \u2192 global map (3-stage)",
+        "movement": "1) Locked macro (0-2s). 2) Pull back to spectral analyzer (2-4s). 3) Crane up to globe (4-8s).",
+        "speed": "Slow crane, smooth transitions",
+        "lens": "Macro 100mm \u2192 50mm \u2192 16mm (globe)",
+        "focus": "Fiber \u2192 spectrum peaks \u2192 map routes",
+        "framing": "Vertical 9:16, fiber centered \u2192 spectrum vertical \u2192 globe centered"
+      },
+      "reference_images": [
+        "REF-003",
+        "REF-005"
+      ],
+      "flow_generation_method": "Image-to-Video (REF-003) + Text-to-Video (map animation)",
+      "transition_to_next": "Crane down from globe to landing station (REF-005)",
+      "sound_cues": [
+        {
+          "cue_id": "SFX-007",
+          "description": "80-channel harmonic chord (subtle)",
+          "trigger": "on_visual",
+          "timestamp": 18.0,
+          "duration": 3.0,
+          "relative_loudness_db": -20,
+          "file_suggestion": "assets/sfx/wdm_chord.wav",
+          "background_music": false
+        },
+        {
+          "cue_id": "SFX-008",
+          "description": "Globe rotation whoosh",
+          "trigger": "on_visual",
+          "timestamp": 21.0,
+          "duration": 2.0,
+          "relative_loudness_db": -15,
+          "file_suggestion": "assets/sfx/globe_spin.wav",
+          "background_music": false
+        }
+      ],
+      "continuity_requirements": [
+        "WDM colors distinct but harmonious",
+        "Cable routes match real map (Telegeography)",
+        "Landing station matches REF-005"
+      ]
+    },
+    {
+      "scene_id": "S05",
+      "order": 5,
+      "narrative_purpose": "Payoff: Connect engineering to viewer's experience",
+      "time_start": 25.0,
+      "time_end": 30.0,
+      "duration": 5.0,
+      "narration": "So the next time you click a link \u2014 remember: your request just rode a rainbow of laser light through glass at the bottom of the ocean. That's not magic. That's engineering. Subscribe for more.",
+      "opening_visual": "Landing station: Cable enters building, termination frame, strain relief. Technician connects patch cord.",
+      "main_action": "Patch cord connected \u2192 light pulses into local fiber \u2192 transition to user's device screen \u2192 video plays.",
+      "closing_visual": "User's phone screen shows this video. Pull back to globe: cable network pulses with light. Text: 'Engineered. Not magic.'",
+      "camera": {
+        "position": "Landing station medium \u2192 macro patch cord \u2192 device screen \u2192 globe pull-back",
+        "movement": "1) Tracking shot along cable tray. 2) Macro on connector. 3) Match cut to screen. 4) Globe crane pull-back.",
+        "speed": "Tracking 1s, macro 0.5s, crane 2s",
+        "lens": "35mm \u2192 100mm \u2192 16mm",
+        "focus": "Connector \u2192 screen text \u2192 globe network",
+        "framing": "Vertical 9:16, vertical cable tray lines \u2192 screen centered \u2192 globe centered"
+      },
+      "reference_images": [
+        "REF-001",
+        "REF-005"
+      ],
+      "flow_generation_method": "Image-to-Video (REF-001, REF-005) + Text-to-Video (device/globe)",
+      "transition_to_next": "End \u2014 fade to black with channel logo",
+      "sound_cues": [
+        {
+          "cue_id": "SFX-009",
+          "description": "Patch cord click + fiber link light",
+          "trigger": "on_visual",
+          "timestamp": 25.5,
+          "duration": 0.5,
+          "relative_loudness_db": -6,
+          "file_suggestion": "assets/sfx/connector_click.wav",
+          "background_music": false
+        },
+        {
+          "cue_id": "SFX-010",
+          "description": "Success chime",
+          "trigger": "on_visual",
+          "timestamp": 27.0,
+          "duration": 0.5,
+          "relative_loudness_db": -8,
+          "file_suggestion": "assets/sfx/success_chime.wav",
+          "background_music": false
+        },
+        {
+          "cue_id": "BGM-001",
+          "description": "Music swell and resolve",
+          "trigger": "at_timestamp",
+          "timestamp": 25.0,
+          "duration": 5.0,
+          "relative_loudness_db": -20,
+          "file_suggestion": "assets/music/lofi_ambient_30s.wav",
+          "background_music": true
+        }
+      ],
+      "continuity_requirements": [
+        "Cable color matches REF-001",
+        "Globe pulses use WDM colors from S04",
+        "Final frame holds 1s for end screen"
+      ]
+    }
+  ],
+  "generated_at": "2026-12-11T16:31:30.754934"
+}

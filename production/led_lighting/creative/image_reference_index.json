@@ -1,0 +1,63 @@
+{
+  "topic": "led lighting",
+  "slug": "led_lighting",
+  "references": [
+    {
+      "ref_id": "REF-001",
+      "purpose": "Establish LED die at quantum scale \u2014 the photon birthplace",
+      "subject": "LED die extreme macro: InGaN/GaN multiple quantum wells, phosphor layer, package outline",
+      "view_type": "Angled macro, 30\u00b0 off-axis, showing layer stack depth",
+      "scenes": [
+        "S01",
+        "S05"
+      ],
+      "status": "Required",
+      "composition_req": "Rule of thirds: QW stack left third, phosphor center, leads right. Leading lines from contacts to QWs."
+    },
+    {
+      "ref_id": "REF-002",
+      "purpose": "Reveal LED layer stack and carrier flow \u2014 the semiconductor sandwich",
+      "subject": "LED die orthographic cross-section. All layers labeled. Electron/hole flow arrows.",
+      "view_type": "Orthographic side view, perpendicular to layers",
+      "scenes": [
+        "S02"
+      ],
+      "status": "Required",
+      "composition_req": "Symmetrical layer stack. Labels for each layer (thin technical font). Carrier flow arrows. Scale bar: 1\u00b5m."
+    },
+    {
+      "ref_id": "REF-003",
+      "purpose": "Show quantum wavefunction overlap and photon emission in a single well",
+      "subject": "Single InGaN quantum well (3nm) extreme macro. Electron/hole wavefunctions, recombination event, photon.",
+      "view_type": "Extreme macro, perpendicular to well plane, dark field",
+      "scenes": [
+        "S03"
+      ],
+      "status": "Required",
+      "composition_req": "Well centered horizontally. Overlap at 1/3. Band diagram overlay top. Photon exits right."
+    },
+    {
+      "ref_id": "REF-004",
+      "purpose": "Show phosphor conversion \u2014 blue photons become white light",
+      "subject": "YAG:Ce phosphor layer macro. Blue photons (450nm) incident. Yellow photons (550-580nm) emitted. CCT slider.",
+      "view_type": "Macro 50mm, 30\u00b0 angle to surface, showing particle depth",
+      "scenes": [
+        "S04"
+      ],
+      "status": "Required",
+      "composition_req": "Phosphor particles fill left. Blue\u2192yellow conversion at center. Spectral graph right with CCT slider."
+    },
+    {
+      "ref_id": "REF-005",
+      "purpose": "Show driver electronics and room-scale illumination \u2014 from quantum to home",
+      "subject": "Flyback driver + LED package \u2192 room illumination. AC mains \u2192 PFC \u2192 flyback \u2192 constant current \u2192 LED \u2192 room.",
+      "view_type": "Sequence: driver macro \u2192 LED package \u2192 room wide \u2192 window pull-back",
+      "scenes": [
+        "S05"
+      ],
+      "status": "Required",
+      "composition_req": "Sequence: driver left \u2192 package center \u2192 lamp right. Final: stars centered."
+    }
+  ],
+  "generated_at": "2026-12-11 16:25:34.395729"
+}

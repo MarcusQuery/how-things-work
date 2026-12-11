@@ -1,0 +1,41 @@
+{
+  "topic": "new_data_center_demos_an_energy_saving_mode",
+  "generated_at": "2026-12-10 20:34:36.619226",
+  "references": [
+    {
+      "ref_id": "REF-001",
+      "scene_ids": [
+        "S01"
+      ],
+      "purpose": ""
+    },
+    {
+      "ref_id": "REF-002",
+      "scene_ids": [
+        "S02"
+      ],
+      "purpose": ""
+    },
+    {
+      "ref_id": "REF-003",
+      "scene_ids": [
+        "S03"
+      ],
+      "purpose": ""
+    },
+    {
+      "ref_id": "REF-004",
+      "scene_ids": [
+        "S04"
+      ],
+      "purpose": ""
+    },
+    {
+      "ref_id": "REF-005",
+      "scene_ids": [
+        "S05"
+      ],
+      "purpose": ""
+    }
+  ]
+}

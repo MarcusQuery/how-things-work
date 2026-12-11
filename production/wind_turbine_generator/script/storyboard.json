@@ -1,0 +1,15 @@
+{
+  "topic": "Wind Turbine Generator",
+  "total_duration": 30.0,
+  "scenes": [
+    {"scene_id": "S01", "order": 1, "duration_seconds": 6.0, "narration_text": "Ever wondered how a wind turbine generator actually works? Wind pushes the blades, spinning a shaft.", "narration_start": 0.0, "narration_end": 6.0, "visual_description": "Establishing shot: wind turbine generator in its environment", "camera_angle": "wide_establishing", "camera_movement": "slow_push_in", "transition_to_next": "hard_cut", "sound_effects": [], "reference_image_ids": ["REF-001"], "flow_prompt_id": "S01"},
+    {"scene_id": "S02", "order": 2, "duration_seconds": 6.0, "narration_text": "Inside the nacelle, a gearbox increases rotation from 15 RPM to 1500 RPM for the generator.", "narration_start": 6.0, "narration_end": 12.0, "visual_description": "Cutaway view: Internal components revealed", "camera_angle": "cutaway", "camera_movement": "static", "transition_to_next": "hard_cut", "sound_effects": [], "reference_image_ids": ["REF-002"], "flow_prompt_id": "S02"},
+    {"scene_id": "S03", "order": 3, "duration_seconds": 6.0, "narration_text": "Spinning magnets inside copper coils induce alternating current by Faraday's law.", "narration_start": 12.0, "narration_end": 18.0, "visual_description": "Close-up: Key mechanism in operation", "camera_angle": "close_up", "camera_movement": "static", "transition_to_next": "hard_cut", "sound_effects": [], "reference_image_ids": ["REF-003"], "flow_prompt_id": "S03"},
+    {"scene_id": "S04", "order": 4, "duration_seconds": 6.0, "narration_text": "Transformers step up voltage for efficient transmission across the power grid.", "narration_start": 18.0, "narration_end": 24.0, "visual_description": "Process flow: Energy/input to transformation to output", "camera_angle": "medium", "camera_movement": "slow_push_in", "transition_to_next": "hard_cut", "sound_effects": [], "reference_image_ids": ["REF-004"], "flow_prompt_id": "S04"},
+    {"scene_id": "S05", "order": 5, "duration_seconds": 6.0, "narration_text": "Wind to spin to magnets to current to grid to you. Subscribe for more!", "narration_start": 24.0, "narration_end": 30.0, "visual_description": "Summary: Complete system in context with CTA", "camera_angle": "wide_establishing", "camera_movement": "slow_pull_out", "transition_to_next": "fade_to_black", "sound_effects": [], "reference_image_ids": ["REF-005"], "flow_prompt_id": "S05"}
+  ],
+  "narration_full": "Ever wondered how a wind turbine generator actually works? Wind pushes the blades, spinning a shaft. Inside the nacelle, a gearbox increases rotation from 15 RPM to 1500 RPM for the generator. Spinning magnets inside copper coils induce alternating current by Faraday's law. Transformers step up voltage for efficient transmission across the power grid. Wind to spin to magnets to current to grid to you. Subscribe for more!",
+  "word_count": 75,
+  "estimated_wpm": 150.0,
+  "generated_at": "2026-12-10T19:00:00"
+}

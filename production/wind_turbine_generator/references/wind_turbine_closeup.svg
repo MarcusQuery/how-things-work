@@ -1,0 +1,12 @@
+<svg width="720" height="1280" viewBox="0 0 720 1280" xmlns="http://www.w3.org/2000/svg">
+  <rect width="720" height="1280" fill="#1a1a2e"/>
+  <circle cx="360" cy="640" r="200" fill="#333" stroke="#555" stroke-width="3"/>
+  <circle cx="360" cy="640" r="180" fill="#111" stroke="#333" stroke-width="2"/>
+  <g stroke="#B87333" stroke-width="4" fill="none">
+    <line x1="360" y1="440" x2="360" y2="540"/>
+    <line x1="360" y1="740" x2="360" y2="840"/>
+    <line x1="160" y1="640" x2="260" y2="640"/>
+    <line x1="460" y1="640" x2="560" y2="640"/>
+  </g>
+  <text x="360" y="1200" text-anchor="middle" fill="#fff" font-size="24" font-family="sans-serif">Generator Close-up - Rotor/Stator</text>
+</svg>

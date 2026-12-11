@@ -1,0 +1,67 @@
+{
+  "topic": "led_lighting",
+  "total_duration": 30.0,
+  "scenes": [
+    {
+      "scene_id": "S01",
+      "duration": 4.0,
+      "narration_start": 0.0,
+      "narration_end": 4.0,
+      "narration_text": "Right now, trillions of electrons are falling across a quantum cliff inside this bulb \u2014 and each fall emits a single photon of light.",
+      "reference_image_ids": [
+        "REF-001"
+      ],
+      "flow_generation_method": "Image-to-Video (REF-001)",
+      "transition_to_next": "Match cut: photon leaving die \u2192 cross-section of LED package"
+    },
+    {
+      "scene_id": "S02",
+      "duration": 5.0,
+      "narration_start": 4.0,
+      "narration_end": 9.0,
+      "narration_text": "But it's not magic. It's a precision sandwich: n-type electrons, p-type holes, and between them \u2014 quantum wells thinner than a virus where light is born.",
+      "reference_image_ids": [
+        "REF-002"
+      ],
+      "flow_generation_method": "Image-to-Video (REF-002) + Text-to-Video (carrier animation)",
+      "transition_to_next": "Macro zoom into single quantum well (REF-002 \u2192 REF-003)"
+    },
+    {
+      "scene_id": "S03",
+      "duration": 8.0,
+      "narration_start": 9.0,
+      "narration_end": 17.0,
+      "narration_text": "Inside each 3-nanometer well, quantum mechanics traps electrons and holes. Their wavefunctions overlap. When they recombine \u2014 bang \u2014 a blue photon is born. Billions of times per second.",
+      "reference_image_ids": [
+        "REF-003"
+      ],
+      "flow_generation_method": "Image-to-Video (REF-003)",
+      "transition_to_next": "Photon exits die \u2192 phosphor layer macro (REF-004)"
+    },
+    {
+      "scene_id": "S04",
+      "duration": 8.0,
+      "narration_start": 17.0,
+      "narration_end": 25.0,
+      "narration_text": "But blue alone isn't white. The secret: a yellow phosphor blanket. Blue photons hit cerium-doped yttrium aluminum garnet \u2014 each collision spawns a yellow photon. Blue + yellow = white. Tuning the mix gives warm 2700K or cool 6500K.",
+      "reference_image_ids": [
+        "REF-004"
+      ],
+      "flow_generation_method": "Image-to-Video (REF-004) + Text-to-Video (spectral animation)",
+      "transition_to_next": "Photon stream exits package \u2192 bulb \u2192 room (REF-001, REF-005)"
+    },
+    {
+      "scene_id": "S05",
+      "duration": 5.0,
+      "narration_start": 25.0,
+      "narration_end": 30.0,
+      "narration_text": "Next time you flip a switch \u2014 remember: you just sent electrons tumbling down a quantum cliff, through five atom-thin traps, past a phosphor cloud, to light your room. That's not a bulb. That's quantum engineering. Subscribe for more.",
+      "reference_image_ids": [
+        "REF-001",
+        "REF-005"
+      ],
+      "flow_generation_method": "Image-to-Video (REF-001, REF-005) + Text-to-Video (driver animation)",
+      "transition_to_next": "End \u2014 fade to black with channel logo"
+    }
+  ]
+}

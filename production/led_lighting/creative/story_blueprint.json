@@ -1,0 +1,66 @@
+{
+  "topic": "led lighting",
+  "slug": "led_lighting",
+  "core_question": "How does a led lighting actually work at the physical level?",
+  "curiosity_hook": "Every second, led lighting handles massive scale \u2014 but almost no one knows how.",
+  "hook_visual": "Extreme close-up of the led lighting's critical interface, then pull back to reveal scale",
+  "why_care": "led lighting is everywhere, yet its inner workings remain invisible to most.",
+  "central_mechanism": "The led lighting operates through a precise sequence of energy conversion steps, each governed by fundamental physics principles.",
+  "beats": [
+    {
+      "name": "Hook",
+      "time_start": 0.0,
+      "time_end": 4.0,
+      "purpose": "Create immediate curiosity with a counter-intuitive fact",
+      "key_revelation": "The surprising scale or invisibility of the mechanism",
+      "narration": "",
+      "visual_reveal": ""
+    },
+    {
+      "name": "Discovery",
+      "time_start": 4.0,
+      "time_end": 9.0,
+      "purpose": "Orient the viewer: what is it, where is it, why does it exist?",
+      "key_revelation": "The physical reality and location of the mechanism",
+      "narration": "",
+      "visual_reveal": ""
+    },
+    {
+      "name": "Mechanism",
+      "time_start": 9.0,
+      "time_end": 17.0,
+      "purpose": "Reveal the central mechanism step by step",
+      "key_revelation": "The led lighting operates through a precise sequence of energy conversion steps, each governed by fundamental physics principles.",
+      "narration": "",
+      "visual_reveal": ""
+    },
+    {
+      "name": "Deep Dive",
+      "time_start": 17.0,
+      "time_end": 25.0,
+      "purpose": "Show the non-obvious detail that makes it actually work",
+      "key_revelation": "The engineering insight that solves the core constraint",
+      "narration": "",
+      "visual_reveal": ""
+    },
+    {
+      "name": "Payoff",
+      "time_start": 25.0,
+      "time_end": 30.0,
+      "purpose": "Resolve the hook question with a memorable takeaway",
+      "key_revelation": "Answer to opening question + why this matters",
+      "narration": "",
+      "visual_reveal": ""
+    }
+  ],
+  "visual_reveal_strategy": "The moment the The led lighting operates through a precise sequence of energy conversion steps, each governed by fundamental physics principles. is revealed in action",
+  "constraints": [
+    "One central mechanism only",
+    "No fictional stories",
+    "Technical accuracy over drama",
+    "Visuals must match narration beat-for-beat",
+    "30 seconds \u00b1 2 seconds total",
+    "Vertical 9:16 composition throughout"
+  ],
+  "generated_at": "2026-12-11T16:25:34.390905"
+}

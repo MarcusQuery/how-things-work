@@ -1,0 +1,56 @@
+{
+  "topic": "new_data_center_demos_an_energy_saving_mode",
+  "total_duration": 30.0,
+  "scenes": [
+    {
+      "scene_id": "S01",
+      "duration": 6.8,
+      "narration_start": 0.0,
+      "narration_end": 6.8,
+      "reference_image_ids": [
+        "REF-001"
+      ],
+      "flow_prompt_id": "S01"
+    },
+    {
+      "scene_id": "S02",
+      "duration": 6.8,
+      "narration_start": 6.8,
+      "narration_end": 13.6,
+      "reference_image_ids": [
+        "REF-002"
+      ],
+      "flow_prompt_id": "S02"
+    },
+    {
+      "scene_id": "S03",
+      "duration": 6.8,
+      "narration_start": 13.6,
+      "narration_end": 20.4,
+      "reference_image_ids": [
+        "REF-003"
+      ],
+      "flow_prompt_id": "S03"
+    },
+    {
+      "scene_id": "S04",
+      "duration": 6.8,
+      "narration_start": 20.4,
+      "narration_end": 27.2,
+      "reference_image_ids": [
+        "REF-004"
+      ],
+      "flow_prompt_id": "S04"
+    },
+    {
+      "scene_id": "S05",
+      "duration": 2.8,
+      "narration_start": 27.2,
+      "narration_end": 30.0,
+      "reference_image_ids": [
+        "REF-005"
+      ],
+      "flow_prompt_id": "S05"
+    }
+  ]
+}

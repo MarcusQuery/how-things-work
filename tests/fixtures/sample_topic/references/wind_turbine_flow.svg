@@ -1,0 +1,19 @@
+<svg width="720" height="1280" viewBox="0 0 720 1280" xmlns="http://www.w3.org/2000/svg">
+  <rect width="720" height="1280" fill="#1a1a2e"/>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 Z" fill="#FFD700"/>
+    </marker>
+  </defs>
+  <text x="360" y="80" text-anchor="middle" fill="#FFD700" font-size="28" font-family="sans-serif">Energy Flow</text>
+  <rect x="100" y="150" width="150" height="80" fill="#58A6FF" rx="10"/>
+  <text x="175" y="200" text-anchor="middle" fill="#fff" font-size="16">Wind</text>
+  <path d="M250 190 L310 190" stroke="#FFD700" stroke-width="4" marker-end="url(#arrow)"/>
+  <rect x="310" y="150" width="100" height="80" fill="#8B5A2B" rx="10"/>
+  <text x="360" y="200" text-anchor="middle" fill="#fff" font-size="16">Turbine</text>
+  <path d="M410 190 L470 190" stroke="#FFD700" stroke-width="4" marker-end="url(#arrow)"/>
+  <rect x="470" y="150" width="150" height="80" fill="#B87333" rx="10"/>
+  <text x="545" y="200" text-anchor="middle" fill="#fff" font-size="16">Generator</text>
+  <path d="M620 190 L680 190" stroke="#FFD700" stroke-width="4" marker-end="url(#arrow)"/>
+  <text x="360" y="1200" text-anchor="middle" fill="#fff" font-size="24" font-family="sans-serif">Wind → Turbine → Generator → Grid</text>
+</svg>

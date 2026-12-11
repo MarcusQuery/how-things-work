@@ -1,0 +1,326 @@
+{
+  "topic": "led lighting",
+  "slug": "led_lighting",
+  "master_subject": "LED lighting system \u2014 from quantum well to room illumination",
+  "canonical_name": "White LED package with phosphor conversion and driver",
+  "variants": [
+    "LED die (bare, wire-bonded)",
+    "LED package (phosphor-converted, 3.5mm)",
+    "LED package with remote phosphor",
+    "COB (chip-on-board) array",
+    "Driver-integrated smart bulb"
+  ],
+  "geometry": [],
+  "materials": [
+    {
+      "name": "Sapphire substrate",
+      "color_hex": "#E8E8F0",
+      "roughness": 0.02,
+      "reflectivity": 0.04,
+      "notes": "Transparent, slight blue tint"
+    },
+    {
+      "name": "GaN buffer",
+      "color_hex": "#D0D0D0",
+      "roughness": 0.05,
+      "reflectivity": 0.08,
+      "notes": "Transparent, slight texture"
+    },
+    {
+      "name": "n-GaN (Si-doped)",
+      "color_hex": "#2D3A4A",
+      "roughness": 0.1,
+      "reflectivity": 0.2,
+      "notes": "Dark blue-gray, doped"
+    },
+    {
+      "name": "InGaN quantum well",
+      "color_hex": "#00D4FF",
+      "roughness": 0.02,
+      "reflectivity": 0.05,
+      "notes": "Glowing blue during recombination"
+    },
+    {
+      "name": "GaN barrier",
+      "color_hex": "#2D3A4A",
+      "roughness": 0.1,
+      "reflectivity": 0.15,
+      "notes": "Dark blue-gray, undoped"
+    },
+    {
+      "name": "p-GaN (Mg-doped)",
+      "color_hex": "#4A4A4A",
+      "roughness": 0.15,
+      "reflectivity": 0.25,
+      "notes": "Dark gray, hole-rich"
+    },
+    {
+      "name": "ITO contact",
+      "color_hex": "#B0B0B0",
+      "roughness": 0.05,
+      "reflectivity": 0.3,
+      "notes": "Transparent conductive, slight haze"
+    },
+    {
+      "name": "Metal contacts (Ti/Al/Ni/Au)",
+      "color_hex": "#C0C0C0",
+      "roughness": 0.1,
+      "reflectivity": 0.8,
+      "notes": "Reflective metal stack"
+    },
+    {
+      "name": "YAG:Ce phosphor",
+      "color_hex": "#FFD700",
+      "roughness": 0.1,
+      "reflectivity": 0.4,
+      "notes": "Yellow-orange, converts blue to yellow"
+    },
+    {
+      "name": "Silicone encapsulant",
+      "color_hex": "#E8E8E8",
+      "roughness": 0.05,
+      "reflectivity": 0.1,
+      "notes": "Transparent, soft"
+    },
+    {
+      "name": "Ceramic package",
+      "color_hex": "#2D3A4A",
+      "roughness": 0.2,
+      "reflectivity": 0.15,
+      "notes": "Dark gray, thermal conductor"
+    },
+    {
+      "name": "Ferrite core",
+      "color_hex": "#3A3A3A",
+      "roughness": 0.4,
+      "reflectivity": 0.3,
+      "notes": "Dark gray, magnetic"
+    }
+  ],
+  "color_palette": {
+    "primary": [
+      "#2D3A4A",
+      "#4A4A4A",
+      "#FFD700"
+    ],
+    "accent": [
+      "#00D4FF",
+      "#FF8C00",
+      "#32CD32"
+    ],
+    "ui": [
+      "#FFFFFF",
+      "#FFD700",
+      "#FF4444"
+    ]
+  },
+  "lighting_presets": [
+    {
+      "name": "led_macro",
+      "color_temp_k": 5500,
+      "description": "Dark-field + ring for quantum macro",
+      "key_direction": "Ring + side accent",
+      "fill_ratio": 0.1,
+      "volumetric": false
+    },
+    {
+      "name": "led_package",
+      "color_temp_k": 5500,
+      "description": "Ring + directional for package",
+      "key_direction": "Ring + top",
+      "fill_ratio": 0.2,
+      "volumetric": false
+    },
+    {
+      "name": "led_cross_section",
+      "color_temp_k": 5000,
+      "description": "Even frontal for cross-section",
+      "key_direction": "Even frontal",
+      "fill_ratio": 0.8,
+      "volumetric": false
+    },
+    {
+      "name": "phosphor_conversion",
+      "color_temp_k": 5500,
+      "description": "Ring + directional blue source",
+      "key_direction": "Ring + directional",
+      "fill_ratio": 0.2,
+      "volumetric": false
+    },
+    {
+      "name": "driver_pcb",
+      "color_temp_k": 5000,
+      "description": "Even technical for PCB",
+      "key_direction": "Even frontal",
+      "fill_ratio": 0.7,
+      "volumetric": false
+    },
+    {
+      "name": "room_illumination",
+      "color_temp_k": 3500,
+      "description": "Warm 2700K room ambient",
+      "key_direction": "Overhead + lamp",
+      "fill_ratio": 0.4,
+      "volumetric": false
+    }
+  ],
+  "environments": [
+    {
+      "name": "led_macro_studio",
+      "description": "Clean macro studio, zero vibration",
+      "lighting": {
+        "name": "led_macro",
+        "color_temp_k": 5500,
+        "description": "Dark-field + ring for quantum macro",
+        "key_direction": "Ring + side accent",
+        "fill_ratio": 0.1,
+        "volumetric": false
+      },
+      "atmosphere": "Dark field, zero vibration, anti-static",
+      "scale_references": [
+        "Quantum well (3nm)",
+        "Photon (wavelength)"
+      ]
+    },
+    {
+      "name": "led_package_lab",
+      "description": "Clean technical lab, anti-static",
+      "lighting": {
+        "name": "led_package",
+        "color_temp_k": 5500,
+        "description": "Ring + directional for package",
+        "key_direction": "Ring + top",
+        "fill_ratio": 0.2,
+        "volumetric": false
+      },
+      "atmosphere": "Technical, organized, labeled",
+      "scale_references": [
+        "Package (3.5mm)",
+        "Wire bond (25\u00b5m)"
+      ]
+    },
+    {
+      "name": "phosphor_lab",
+      "description": "Controlled blue illumination, clean",
+      "lighting": {
+        "name": "phosphor_conversion",
+        "color_temp_k": 5500,
+        "description": "Ring + directional blue source",
+        "key_direction": "Ring + directional",
+        "fill_ratio": 0.2,
+        "volumetric": false
+      },
+      "atmosphere": "Controlled blue source, particle visualization",
+      "scale_references": [
+        "Phosphor particle (15\u00b5m)",
+        "Blue photon (450nm)"
+      ]
+    },
+    {
+      "name": "driver_lab",
+      "description": "Technical bench, instruments visible",
+      "lighting": {
+        "name": "driver_pcb",
+        "color_temp_k": 5000,
+        "description": "Even technical for PCB",
+        "key_direction": "Even frontal",
+        "fill_ratio": 0.7,
+        "volumetric": false
+      },
+      "atmosphere": "Technical, organized, labeled",
+      "scale_references": [
+        "Flyback (10mm)",
+        "MOSFET (5mm)"
+      ]
+    },
+    {
+      "name": "bedroom_night",
+      "description": "Cozy bedroom, 3AM, warm lamp",
+      "lighting": {
+        "name": "room_illumination",
+        "color_temp_k": 3500,
+        "description": "Warm 2700K room ambient",
+        "key_direction": "Overhead + lamp",
+        "fill_ratio": 0.4,
+        "volumetric": false
+      },
+      "atmosphere": "Warm 2700K, cozy, intimate",
+      "scale_references": [
+        "Lamp (20cm)",
+        "Window (1m)",
+        "Stars (infinity)"
+      ]
+    }
+  ],
+  "scale_references": {
+    "Quantum well thickness": "3nm (1/30,000 human hair)",
+    "Phosphor particle": "15\u00b5m (1/5 human hair)",
+    "LED package": "3.5mm (grain of rice)",
+    "Flyback transformer": "10mm (pencil eraser)",
+    "LED die": "1mm (pinhead)",
+    "Quantum well photon": "450nm wavelength"
+  },
+  "camera_art_direction": {
+    "aspect_ratio": "9:16 vertical",
+    "style": "Cinematic engineering documentary \u2014 not explainer animation",
+    "depth_of_field": "Shallow for macro, deep for establishing",
+    "annotations": "Minimal, clean, technical font (IBM Plex Mono)",
+    "composition_rules": [
+      "Rule of thirds for establishing shots",
+      "Centered for technical cutaways",
+      "Leading lines for process flows",
+      "Negative space for scale"
+    ],
+    "color_grading": "Blue-yellow split for quantum/phosphor contrast"
+  },
+  "reference_relationships": [
+    {
+      "ref_id": "REF-001",
+      "subject": "LED die extreme macro \u2014 quantum wells + phosphor",
+      "view_type": "Angled macro, 30\u00b0 off-axis",
+      "derived_from": "Primary reference",
+      "used_in": "S01, S05"
+    },
+    {
+      "ref_id": "REF-002",
+      "subject": "LED layer stack orthographic cross-section",
+      "view_type": "Orthographic side view",
+      "derived_from": "Derived from REF-001 geometry",
+      "used_in": "S02"
+    },
+    {
+      "ref_id": "REF-003",
+      "subject": "Single quantum well extreme macro \u2014 wavefunctions + photon",
+      "view_type": "Extreme macro, dark field",
+      "derived_from": "New generation (zoom into REF-002)",
+      "used_in": "S03"
+    },
+    {
+      "ref_id": "REF-004",
+      "subject": "YAG:Ce phosphor layer macro \u2014 blue\u2192yellow conversion",
+      "view_type": "Macro 50mm, 30\u00b0 angle",
+      "derived_from": "New generation (zoom into REF-001 phosphor)",
+      "used_in": "S04"
+    },
+    {
+      "ref_id": "REF-005",
+      "subject": "Flyback driver + LED package \u2192 room illumination",
+      "view_type": "Sequence: macro \u2192 medium \u2192 wide \u2192 16mm pull-back",
+      "derived_from": "New generation (driver + context)",
+      "used_in": "S05"
+    }
+  ],
+  "consistency_rules": [
+    "Quantum well thickness ALWAYS 3nm (5 wells \u00d7 3nm)",
+    "Phosphor particle size ALWAYS 15\u00b5m (YAG:Ce)",
+    "LED package dimensions ALWAYS 3.5\u00d73.5\u00d72mm",
+    "Quantum well count ALWAYS 5 (InGaN/GaN MQWs)",
+    "Photon wavelength ALWAYS 450nm (blue) from QWs",
+    "Phosphor conversion ALWAYS blue\u2192yellow (450nm\u2192550-580nm)",
+    "Package geometry IDENTICAL across REF-001, S01, S05",
+    "Driver topology ALWAYS flyback with primary-side regulation",
+    "No gears, rotors, stators, or mechanical rotation in LED visuals",
+    "CCT range 2700K\u20136500K via phosphor thickness only"
+  ],
+  "generated_at": "2026-12-11T16:25:34.391953"
+}
